@@ -4,7 +4,12 @@ An AI health assistant with persistent memory, specialised agents, deterministic
 health calculators, voice input/output and RAG knowledge retrieval.
 
 ---
+## Live Demo
 
+- **Frontend:** https://aura-ai-coach.vercel.app
+- **Backend API:** https://aura-ai-coach-m720.onrender.com
+
+---
 ## Architecture
 
 ```
