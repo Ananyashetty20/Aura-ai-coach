@@ -16,4 +16,4 @@ def handle_health_query(query: str):
     {query}
     """
 
-    return "[HEALTH AGENT]\n\n" + generate_response(prompt)
+    return generate_response(prompt)

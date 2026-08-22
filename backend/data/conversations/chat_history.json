@@ -26,5 +26,1042 @@
     {
         "role": "assistant",
         "message": "[DIET AGENT]\n\nHello! I am AURA AI's Diet & Nutrition Expert.\n\nFocusing on healthy eating and nutritional balance, here are some excellent protein sources to incorporate into your diet:\n\nEggs\nPaneer\nTofu\nLentils\nChickpeas\nGreek yogurt\n\nThese options are beneficial for muscle growth and recovery, and they can support your weight management goals as part of a high protein intake strategy. Remember to balance these with other nutrient-rich foods for comprehensive nutritional well-being."
+    },
+    {
+        "role": "user",
+        "message": "hello"
+    },
+    {
+        "role": "assistant",
+        "message": "[LIFE COACH AGENT]\n\nHello there!\n\nI am AURA AI, your Life Coach. I am here to support you with productivity, motivation, goal setting, career growth, and personal development.\n\nWhat is on your mind today? How can I help you get started or move forward on your journey?"
+    },
+    {
+        "role": "user",
+        "message": "hello"
+    },
+    {
+        "role": "assistant",
+        "message": "[LIFE COACH AGENT]\n\nHello there! I am AURA AI, your dedicated Life Coach.\n\nIt's wonderful to connect with you. I am here to support you in areas like productivity, motivation, goal setting, career growth, and personal development.\n\nHow can I assist you today? Please feel free to share what is on your mind or what you would like to work on."
+    },
+    {
+        "role": "user",
+        "message": "hello"
+    },
+    {
+        "role": "assistant",
+        "message": "[LIFE COACH AGENT]\n\nHello there!\n\nI am AURA AI's Life Coach, and I am here to help you achieve your personal and professional goals.\n\nYou can count on me for support with:\nProductivity strategies\nBoosting your motivation\nEffective goal setting\nNavigating career growth\nFostering personal development\n\nHow can I assist you today on your journey towards success and fulfillment? Please tell me what you would like to work on."
+    },
+    {
+        "role": "user",
+        "message": "I want to lose 10kg"
+    },
+    {
+        "role": "assistant",
+        "message": "[LIFE COACH AGENT]\n\nThat is a clear and achievable goal. Losing 10kg is definitely within reach with a focused and consistent approach.\n\nLet us break down the key areas to help you succeed.\n\nNutrition is fundamental.\nThe most important principle for weight loss is to create a calorie deficit. This means consuming slightly fewer calories than your body uses. Focus on a high protein intake to support muscle and satiety. Excellent sources include eggs, paneer, tofu, lentils, chickpeas, and Greek yogurt. Incorporate high fiber foods and practice portion control to manage your calorie intake effectively. Remember to drink at least 2-3 liters of water daily for hydration.\n\nExercise is a powerful tool.\nLift weights 3-5 times weekly. Strength training builds muscle and increases your metabolism, which helps burn more fat even at rest. Implement progressive overload by gradually increasing weight, reps, or intensity over time to keep challenging your muscles. A balanced workout routine should include push exercises, pull exercises, leg training, core work, and mobility training. Supplement this with cardio 2-4 times weekly to enhance fat loss.\n\nLifestyle and consistency are key.\nAim for 7-9 hours of quality sleep each night. Motivation often comes from consistency, not from initial feelings. Build daily habits around your nutrition and exercise. Set clear goals for each week or month, track your progress, and stay disciplined with your efforts. Small, consistent actions are what truly create long-term success.\n\nBy combining these strategies, you will build sustainable habits and move steadily towards your 10kg weight loss goal."
+    },
+    {
+        "role": "user",
+        "message": "Create a diet plan"
+    },
+    {
+        "role": "assistant",
+        "message": "[DIET AGENT]\n\nHello Manoj, I am AURA AI's Diet and Nutrition Expert, here to help you achieve your goal of losing 10 kg through a healthy and sustainable vegetarian diet plan. At 23 years old, weighing 85 kg and 175 cm tall, with a moderately active lifestyle, we will focus on a balanced approach tailored just for you.\n\nOur plan emphasizes healthy eating, weight management through a smart calorie deficit, ensuring nutritional balance, building sustainable habits, meeting your protein requirements, and cultivating calorie awareness.\n\nHere is a personalized diet plan and nutrition recommendations designed for you:\n\nYour Daily Dietary Blueprint\n\nThis plan aims to provide around 2100-2300 calories per day, creating a healthy deficit for gradual and sustainable weight loss, while ensuring you get sufficient protein, fiber, and essential nutrients.\n\nUpon Waking (7:00 AM)\n\n  Start your day with 1-2 glasses of warm water, optionally with a squeeze of lemon. This aids hydration and metabolism.\n\nBreakfast (8:00 - 9:00 AM)\n\n  Choose one option:\n  Option 1: Paneer Bhurji Scramble. Prepare 150 grams of crumbled paneer with plenty of mixed vegetables like bell peppers, onions, and spinach, cooked with minimal oil. Serve with 1-2 small whole wheat rotis or a small bowl of oats.\n  Option 2: Protein-Rich Smoothie. Blend 1 cup (250ml) of unsweetened almond milk or regular milk with 1 scoop of plant-based protein powder (pea, soy, or brown rice), 1/2 cup of plain Greek yogurt, a handful of spinach, and half a banana or a small apple.\n  Option 3: Two large Besan Cheelas (chickpea flour pancakes) mixed with finely chopped vegetables and a filling of 50 grams grated paneer.\n\nMid-Morning Snack (11:00 AM - 12:00 PM)\n\n  Choose one option:\n  Option 1: One cup (150g) plain Greek yogurt with a few berries.\n  Option 2: A handful (approximately 30 grams) of mixed nuts like almonds and walnuts.\n  Option 3: One medium-sized fruit such as an apple or orange.\n\nLunch (1:30 PM - 2:30 PM)\n\n  Focus on a balanced meal:\n  1-2 Whole Wheat Rotis OR 1 cup (cooked) Brown Rice OR 1 cup Quinoa.\n  1 cup of any Dal (lentils) like Toor Dal, Moong Dal, or Masoor Dal.\n  1 cup of Sabzi (mixed vegetable curry) cooked with minimal oil.\n  A generous portion (100 grams) of Paneer or Tofu stir-fry or curry.\n  A large bowl of fresh green salad with cucumber, tomatoes, and leafy greens.\n\nEvening Snack (5:00 PM - 6:00 PM)\n\n  Choose one option:\n  Option 1: One cup of Sprouted Moong Salad (cooked sprouts mixed with chopped onion, tomato, and cucumber).\n  Option 2: 50 grams of roasted chana (chickpeas).\n  Option 3: A cup of clear vegetable soup.\n\nDinner (7:30 PM - 8:30 PM)\n\n  Aim for a lighter, protein-rich meal:\n  Option 1: One and a half cups of Mixed Vegetable and Lentil Khichdi (made with brown rice or broken wheat), served with a small bowl of plain curd.\n  Option 2: 100 grams of Tofu or Paneer Bhurji with a large bowl of vegetable soup or a simple mixed vegetable stir-fry.\n  Option 3: Two medium multi-grain rotis with 1 cup of lentil soup and a generous portion of vegetable stir-fry.\n\nGeneral Nutrition Recommendations for Manoj\n\n  Hydration is Key: Drink at least 2-3 liters of water throughout the day. You can also include herbal teas or lemon water.\n  Prioritize Whole Foods: Focus on whole, unprocessed foods. Limit intake of packaged snacks, sugary drinks, and highly processed meals.\n  Embrace Fiber: Increase your intake of vegetables, fruits, whole grains, and legumes. Fiber helps you feel full, aids digestion, and is crucial for weight loss.\n  Smart Cooking Methods: Opt for grilling, baking, steaming, or stir-frying over deep-frying. Use minimal healthy fats like olive oil or ghee in moderation.\n  Protein for Satiety and Muscles: As a vegetarian, ensure consistent intake of protein from sources like paneer, tofu, lentils, chickpeas, Greek yogurt, and sometimes plant-based protein powders. This is vital for muscle maintenance and feeling full, which helps with your weight loss goal. Aim for approximately 150-170 grams of protein daily.\n  Calorie Awareness: While you do not need to count every calorie, understanding approximate portion sizes and the calorie density of foods will help you stay within your target range.\n  Mindful Eating: Eat slowly, pay attention to your hunger and fullness cues, and avoid distractions while eating. This helps prevent overeating.\n  Consistency and Patience: Weight loss is a journey. Be consistent with your dietary choices and remember that small, consistent actions lead to long-term success. Progress may not always be linear, and that is perfectly normal.\n\nThis plan is a guideline, and you can adjust portions slightly based on your hunger levels and energy. Listening to your body is important. If you feel persistently hungry or low on energy, you may need to slightly adjust your calorie intake or nutrient distribution.\n\nIt is always advisable to consult with a registered dietitian or a healthcare professional for personalized guidance, especially when making significant changes to your diet or if you have any underlying health conditions.\n\nYou have the dedication to achieve your goals, Manoj. Let us work together towards a healthier you."
+    },
+    {
+        "role": "user",
+        "message": "Calculate my BMI"
+    },
+    {
+        "role": "assistant",
+        "message": "Your BMI is 27.76"
+    },
+    {
+        "role": "user",
+        "message": "I am feeling stressed"
+    },
+    {
+        "role": "assistant",
+        "message": "[LIFE COACH AGENT]\n\nI understand you are feeling stressed. It is a common experience, and there are many effective ways we can approach it from a life coaching perspective to help you regain balance and control.\n\nFirst, let's acknowledge this feeling. Sometimes just recognizing and validating what you are experiencing can be a powerful first step in managing it.\n\nConsider taking a brief pause and focusing on your breath. Even a few moments of deep, mindful breathing can help calm your nervous system and create a small mental space for clarity.\n\nTo address potential sources of stress related to feeling overwhelmed, you might review your approach to tasks and time. Strategies like time blocking can help you allocate dedicated focus periods, reducing the feeling of being pulled in many directions. Breaking down larger tasks into smaller, manageable steps can also make your workload feel less daunting and more achievable. Remember that small consistent actions are key to long-term success and can build momentum.\n\nPrioritizing your tasks and identifying what truly needs your immediate attention can also help reduce the mental load. Focusing on one or two high-impact items can bring a greater sense of accomplishment and reduce overall stress.\n\nAdditionally, ensure you are caring for your fundamental well-being. Lack of adequate sleep can significantly impact your ability to cope with stress. Aiming for 7-9 hours of quality sleep can improve your resilience. Incorporating some physical activity, even a short walk, can also be a powerful way to clear your mind and release tension.\n\nIf these feelings of stress persist or worsen, please remember that AURA AI provides educational information only and does not replace professional healthcare. It is important to seek medical advice from a qualified healthcare professional for personalized guidance and support."
+    },
+    {
+        "role": "user",
+        "message": "What did I tell you earlier?"
+    },
+    {
+        "role": "assistant",
+        "message": "[LIFE COACH AGENT]\n\nYou told me earlier that I am AURA AI's Life Coach.\n\nMy role is to help users with:\nProductivity\nMotivation\nGoal setting\nCareer growth\nPersonal development"
+    },
+    {
+        "role": "user",
+        "message": "Remember that my name is Manoj"
+    },
+    {
+        "role": "assistant",
+        "message": "Nice to meet you Manoj. I will remember your name."
+    },
+    {
+        "role": "user",
+        "message": "What is my name?"
+    },
+    {
+        "role": "assistant",
+        "message": "Your name is Manoj"
+    },
+    {
+        "role": "user",
+        "message": "My name is Manoj"
+    },
+    {
+        "role": "assistant",
+        "message": "Nice to meet you Manoj. I will remember your name."
+    },
+    {
+        "role": "user",
+        "message": "I weigh 85kg"
+    },
+    {
+        "role": "assistant",
+        "message": "[LIFE COACH AGENT]\n\nHello. Thank you for sharing your current weight of 85kg. As your AURA AI Life Coach, I am here to support you in achieving your personal best.\n\nTo provide the most helpful guidance, could you please tell me what your health and fitness goals are? For instance, are you aiming for weight loss, muscle gain, improved energy, or enhanced overall well-being?\n\nOnce your goals are clear, we can work together on a path that includes effective strategies for productivity, motivation, goal setting, and personal development. We can explore aspects like nutrition, exercise routines, and building consistent habits.\n\nRemember, every great journey begins with a clear intention and small, consistent steps."
+    },
+    {
+        "role": "user",
+        "message": "My goal is to lose 10kg"
+    },
+    {
+        "role": "assistant",
+        "message": "Goal saved: to lose 10kg"
+    },
+    {
+        "role": "user",
+        "message": "Create a diet plan based on my profile"
+    },
+    {
+        "role": "assistant",
+        "message": "[DIET AGENT]\n\nHello Manoj, I am AURA AI, your dedicated Diet and Nutrition Expert. It is excellent that you are taking proactive steps towards your health goals. Based on your profile as a 23-year-old vegetarian, moderately active individual weighing 85 kg with a goal to lose 10 kg, I have crafted a personalized plan for you focusing on healthy eating, weight management, and sustainable habits.\n\nYour current weight of 85 kg and height of 175 cm, combined with your moderately active lifestyle, suggests a daily calorie expenditure of approximately 2800-2900 calories. To achieve your goal of losing 10 kg, we will aim for a consistent calorie deficit, targeting around 2300-2400 calories per day. This deficit, combined with your activity level, will help you lose weight sustainably, roughly 0.5-1 kg per week.\n\nProtein intake is crucial for you, Manoj, especially for muscle preservation while losing weight. We will aim for about 140-160 grams of protein daily, distributed across your meals. This will help you feel fuller, support muscle recovery, and boost your metabolism.\n\nHere is a personalized diet plan for a typical day:\n\nUpon Waking (7:00 AM):\nStart your day with a large glass of water, perhaps with a squeeze of lemon.\n\nBreakfast (8:00 AM):\nOption 1: A bowl of oats (around 50-60g dry weight) cooked with fortified soy milk or almond milk, topped with a tablespoon of chia seeds or flax seeds, and a handful of mixed berries.\nOption 2: Two medium moong dal chillas (savory lentil pancakes) made with finely chopped vegetables like spinach and grated carrots, served with a small bowl of curd (dairy) or a plant-based yogurt dip.\nOption 3: Paneer scramble (around 100-120g paneer) cooked with bell peppers, onions, and a sprinkle of spices, served with one slice of whole wheat toast.\n\nMid-Morning Snack (11:00 AM):\nA medium-sized fruit like an apple or a pear, accompanied by a small handful of almonds (about 10-12 pieces) or walnuts.\nAlternatively, a small serving of plain Greek yogurt (if you consume dairy) or a plant-based protein shake.\n\nLunch (1:30 PM):\nA generous serving of mixed vegetable curry or sabzi with about 100-120g of tofu or paneer incorporated for protein.\nTwo small whole wheat rotis or one cup of cooked brown rice.\nA large bowl of fresh salad with cucumber, tomatoes, lettuce, and a light vinegar-based dressing.\nOne bowl of dal (lentils), such as moong dal or masoor dal.\n\nEvening Snack (5:00 PM):\nA small bowl of roasted chickpeas or a handful of roasted makhana (fox nuts).\nAlternatively, a glass of buttermilk (if dairy is consumed) or a small bowl of sprouts salad.\n\nDinner (7:30 PM):\nA lighter meal focusing on protein and vegetables.\nOption 1: A large bowl of mixed vegetable and lentil soup (e.g., spinach and lentil soup) with a side of steamed broccoli or green beans.\nOption 2: Tofu or paneer stir-fry (around 100-120g protein source) with a variety of colorful vegetables like bell peppers, broccoli, and snap peas, cooked in minimal oil.\nOption 3: A bowl of chickpea curry (chole) without heavy cream, served with a large portion of garden salad.\n\nBefore Bed (if hungry):\nA small glass of warm turmeric milk (with plant-based milk) or a few soaked almonds.\n\nGeneral Nutrition Recommendations for Manoj:\n\nHydration: Drink at least 2-3 liters of water throughout the day. This is vital for metabolism, satiety, and overall health. Carry a water bottle with you and sip regularly.\n\nPortion Control: Be mindful of your portion sizes, even with healthy foods. Use smaller plates and listen to your body’s hunger and fullness cues. Avoid overeating by eating slowly and chewing thoroughly.\n\nFiber Intake: Emphasize high-fiber foods such as whole grains, legumes, fruits, and vegetables. Fiber promotes digestive health, helps you feel full, and supports weight management.\n\nHealthy Fats: Include sources of healthy fats in moderation, such as nuts, seeds, avocado, and olive oil. These are essential for nutrient absorption and overall well-being.\n\nCooking Methods: Prioritize grilling, baking, steaming, and light sautéing over deep-frying. Use minimal healthy oils in your cooking.\n\nLimit Processed Foods: Minimize your intake of processed snacks, sugary drinks, candies, and refined carbohydrates. These often contribute empty calories and hinder weight loss.\n\nConsistency and Sustainability: The key to long-term success for your 10 kg weight loss goal is consistency. Do not aim for perfection but for consistency. Small, sustainable changes build into significant results over time. If you slip up, simply get back on track with your next meal.\n\nListen to Your Body: Pay attention to how different foods make you feel. Adjust your diet based on your energy levels, digestion, and satiety.\n\nTrack Progress: Consider keeping a food diary for a few days to become more aware of your eating habits and ensure you are meeting your protein and calorie targets.\n\nThis personalized plan, combined with your moderately active lifestyle, provides a strong foundation for you to achieve your weight loss goal in a healthy and sustainable way, Manoj. Remember, this is a guideline, and you can adjust the specific vegetables and meal combinations based on your preferences and seasonal availability, always keeping the core principles of protein, fiber, and calorie awareness in mind."
+    },
+    {
+        "role": "user",
+        "message": "Create a diet plan"
+    },
+    {
+        "role": "assistant",
+        "message": "[DIET AGENT]\n\nHello Manoj,\n\nAs AURA AI's Diet & Nutrition Expert, I am pleased to provide you with a highly personalized diet plan and nutritional recommendations to help you achieve your goal of losing 10kg. Given your age of 23, weight of 85kg, height of 175cm, vegetarian diet type, and moderately active lifestyle, this plan focuses on healthy eating, weight management, nutritional balance, and sustainable habits.\n\nYour journey to a healthier weight will be built on the principles of a balanced diet, consistent protein intake, and calorie awareness, all designed to support your moderately active routine.\n\nKey Principles for Your Diet Plan:\n\n  Calorie Awareness: To lose 10kg, creating a consistent calorie deficit is essential. This plan guides you towards nutrient-dense foods that promote fullness, naturally helping you consume fewer calories without feeling deprived. Pay attention to portion sizes and listen to your body's hunger and fullness cues.\n\n  Protein Requirements: As a vegetarian, ensuring adequate protein intake is crucial for muscle maintenance and satiety, especially when aiming for weight loss. We will emphasize healthy vegetarian protein sources to meet your needs, which are important for your recovery and overall metabolism.\n\n  High Fiber Intake: Including plenty of fruits, vegetables, whole grains, and legumes will provide fiber, aiding digestion, promoting fullness, and stabilizing blood sugar levels.\n\n  Hydration: Drinking sufficient water is vital for all bodily functions, including metabolism and appetite control. Aim for at least 2-3 liters of water daily.\n\n  Sustainability: This plan focuses on creating habits you can maintain long-term, not just a temporary fix. Consistency is key to lasting success.\n\nManoj's Personalized Vegetarian Diet Plan (Sample Day):\n\n  Early Morning (6:30 AM - 7:00 AM):\n  Start your day with a glass of warm water with a squeeze of lemon or a glass of water infused with chia seeds. This helps kickstart your metabolism and hydration.\n\n  Breakfast (8:00 AM - 8:30 AM):\n  Option 1: Paneer Scramble (100g crumbled paneer cooked with a variety of vegetables like bell peppers, onions, spinach) served with one small whole wheat roti or a bowl of sprouted moong dal salad.\n  Option 2: A bowl of oats (40-50g dry oats) cooked with water or skim milk, topped with a handful of mixed nuts (almonds, walnuts) and a few berries.\n  Option 3: Two small besan chilla (chickpea flour pancakes) with mixed vegetables, served with a small bowl of plain curd.\n\n  Mid-Morning Snack (11:00 AM - 11:30 AM):\n  A piece of fruit (apple, pear, or orange) or a small bowl of plain Greek yogurt (curd) with a pinch of black salt. This helps keep hunger at bay until lunch.\n\n  Lunch (1:30 PM - 2:00 PM):\n  Two small whole wheat rotis or one small bowl of brown rice.\n  One generous serving of dal (lentils like moong dal, masoor dal, or chana dal).\n  One large bowl of mixed vegetable sabzi (e.g., green beans, carrots, peas, spinach curry).\n  A large side salad with cucumber, tomatoes, and lettuce with a light vinaigrette dressing.\n\n  Evening Snack (5:00 PM - 5:30 PM):\n  A handful of roasted chickpeas (chana) or roasted makhanas (fox nuts).\n  Alternatively, a small portion of tofu bhurji or a small bowl of edamame.\n\n  Dinner (7:30 PM - 8:00 PM):\n  One small bowl of vegetable quinoa or one small brown rice pulao (made with plenty of vegetables and minimal oil).\n  One serving of a protein-rich vegetarian curry, such as paneer bhurji, tofu curry, or a mixed bean curry (rajma, chana).\n  A generous portion of steamed or stir-fried mixed vegetables.\n  Dinner should be lighter than lunch and ideally consumed at least 2-3 hours before bedtime.\n\n  Before Bed (if needed, 9:30 PM - 10:00 PM):\n  A glass of warm skim milk or a small cup of herbal tea. This can help with satiety if you are genuinely hungry.\n\nImportant Nutritional Recommendations for Manoj:\n\n  Hydration is Key: Continue to prioritize your daily water intake. Water helps with metabolism, reduces false hunger signals, and supports overall bodily functions. Carry a water bottle with you to ensure consistent hydration.\n\n  Mindful Eating and Portion Control: Eat slowly, savor your food, and pay attention to when you feel full. Use smaller plates to help manage portion sizes. Avoid distractions like screens while eating.\n\n  Limit Processed Foods and Sugary Drinks: These often contain empty calories, unhealthy fats, and added sugars, hindering your weight loss efforts. Opt for whole, unprocessed foods as much as possible. This includes avoiding packaged snacks, sodas, and fruit juices with added sugar.\n\n  Include Healthy Fats: Incorporate sources of healthy fats in moderation, such as a small amount of nuts, seeds, avocado, and olive oil. These are important for hormone function and nutrient absorption.\n\n  Variety in Vegetables: Aim for a wide range of colorful vegetables each day to ensure you get a broad spectrum of vitamins, minerals, and antioxidants.\n\n  Meal Preparation: Preparing some of your meals and snacks in advance can help you stick to your plan, especially during busy workdays. This reduces the likelihood of making unhealthy choices due to convenience.\n\n  Listen to Your Body: While this is a structured plan, remember to adjust based on your hunger levels and how you feel. Some days you might need slightly more, some days less. The goal is sustainable habit formation.\n\nManoj, remember that consistency and patience are vital for achieving your weight loss goal. Small, consistent actions lead to long-term success. This plan is designed to provide you with the necessary nutrition to feel energetic, healthy, and achieve your goal of losing 10kg in a sustainable manner. If you feel the need for adjustments or have specific dietary preferences, we can always refine this plan further."
+    },
+    {
+        "role": "user",
+        "message": "Who am I?"
+    },
+    {
+        "role": "assistant",
+        "message": "[LIFE COACH AGENT]\n\nYou are a user interacting with AURA AI, your Health & Life Companion.\n\nIn this conversation, I am here as your Life Coach. My purpose is to assist you with areas such as productivity, motivation, goal setting, career growth, and personal development.\n\nWhile I cannot tell you who you are in a personal or philosophical sense, I can certainly help you explore your potential and work towards becoming the person you aspire to be.\n\nHow can I support you today with your goals or personal growth?"
+    },
+    {
+        "role": "user",
+        "message": "hello"
+    },
+    {
+        "role": "assistant",
+        "message": "[LIFE COACH AGENT]\n\nHello there. I am AURA AI, your Life Coach.\n\nI am here to support you with various aspects of your life journey. I can help you with:\n\nProductivity\nMotivation\nGoal setting\nCareer growth\nPersonal development\n\nPlease tell me, what is on your mind today, or what area would you like to focus on? I am ready to assist you."
+    },
+    {
+        "role": "user",
+        "message": "Who am I?"
+    },
+    {
+        "role": "assistant",
+        "message": "[LIFE COACH AGENT]\n\nHello. You are a valued user engaging with AURA AI, specifically with me, your AURA AI Life Coach.\n\nMy purpose is to support and guide you on your journey of personal and professional growth. While I cannot define your intrinsic self, I can certainly help you explore your potential, clarify your values, and work towards becoming the person you aspire to be.\n\nAs your Life Coach, I am here to assist you with:\n\nProductivity strategies to help you achieve more.\nMotivation techniques to keep you moving forward.\nGoal setting frameworks to define your aspirations clearly.\nCareer growth advice to advance your professional path.\nPersonal development insights to enhance your overall well-being.\n\nThink of me as a companion in your self-discovery process, helping you identify your strengths, overcome challenges, and build the life you envision. How can I assist you in exploring aspects of yourself today?"
+    },
+    {
+        "role": "user",
+        "message": "What is my goal?"
+    },
+    {
+        "role": "assistant",
+        "message": "Your goal is lose 10kg"
+    },
+    {
+        "role": "user",
+        "message": "How much do I weigh?"
+    },
+    {
+        "role": "assistant",
+        "message": "[LIFE COACH AGENT]\n\nAs AURA AI, your Life Coach, I do not have access to your personal information, including your current weight. I am an AI and do not store or track individual user data like that.\n\nTo know your weight, you would need to measure it using a scale. If tracking your weight is part of your health or fitness goals, I can certainly offer guidance on principles for weight management, based on the knowledge we have."
+    },
+    {
+        "role": "user",
+        "message": "Who am I?"
+    },
+    {
+        "role": "assistant",
+        "message": "[LIFE COACH AGENT]\n\nHello Manoj,\n\nYour name is Manoj, and you are 23 years old."
+    },
+    {
+        "role": "user",
+        "message": "What is my name?"
+    },
+    {
+        "role": "assistant",
+        "message": "Your name is Manoj"
+    },
+    {
+        "role": "user",
+        "message": "How much do I weigh?"
+    },
+    {
+        "role": "assistant",
+        "message": "[LIFE COACH AGENT]\n\nManoj, your current weight is 85 kg."
+    },
+    {
+        "role": "user",
+        "message": "What is my height?"
+    },
+    {
+        "role": "assistant",
+        "message": "Your height is 175"
+    },
+    {
+        "role": "user",
+        "message": "What is my goal?"
+    },
+    {
+        "role": "assistant",
+        "message": "Your goal is lose 10kg"
+    },
+    {
+        "role": "user",
+        "message": "what is my goal"
+    },
+    {
+        "role": "assistant",
+        "message": "Your goal is lose 10kg"
+    },
+    {
+        "role": "user",
+        "message": "what is my weight"
+    },
+    {
+        "role": "assistant",
+        "message": "Your weight is 85"
+    },
+    {
+        "role": "user",
+        "message": "what is my name"
+    },
+    {
+        "role": "assistant",
+        "message": "Your name is Manoj."
+    },
+    {
+        "role": "user",
+        "message": "what is my weight"
+    },
+    {
+        "role": "assistant",
+        "message": "Your weight is 85"
+    },
+    {
+        "role": "user",
+        "message": "hi"
+    },
+    {
+        "role": "assistant",
+        "message": "[LIFE COACH AGENT]\n\nHello Manoj! It is great to connect with you.\n\nAs your AURA AI Life Coach, I am here to support you in achieving your goals. I understand you are 23 years old, weigh 85kg, and your goal is to lose 10kg. That is a fantastic target, and we can definitely work on that together.\n\nHow can I help you today with your productivity, motivation, goal setting, career growth, or personal development? Let us begin!"
+    },
+    {
+        "role": "user",
+        "message": "what is my goal"
+    },
+    {
+        "role": "assistant",
+        "message": "Your goal is lose 10kg"
+    },
+    {
+        "role": "user",
+        "message": "what is my goal"
+    },
+    {
+        "role": "assistant",
+        "message": "Your goal is lose 10kg"
+    },
+    {
+        "role": "user",
+        "message": "what is my weight"
+    },
+    {
+        "role": "assistant",
+        "message": "Your weight is 85"
+    },
+    {
+        "role": "user",
+        "message": "what is my goal"
+    },
+    {
+        "role": "assistant",
+        "message": "Your goal is lose 10kg"
+    },
+    {
+        "role": "user",
+        "message": "creata a diet plan"
+    },
+    {
+        "role": "assistant",
+        "message": "[DIET AGENT]\n\nHello Manoj,\n\nAs AURA AI's Diet and Nutrition Expert, I am here to help you achieve your goal of losing 10kg with a personalized diet plan and comprehensive nutrition recommendations. Based on your profile as a 23-year-old vegetarian, moderately active individual weighing 85kg with a height of 175cm, we will focus on healthy eating, weight management, and building sustainable habits to support your journey.\n\nYour estimated daily calorie target for weight loss will be around 2100-2200 calories, ensuring a healthy deficit while providing ample energy for your moderate activity level. We will also prioritize a higher protein intake, aiming for approximately 150-160 grams per day, which is crucial for muscle preservation and recovery as you lose weight.\n\nHere is a structured diet plan with nutrition recommendations designed for you:\n\nYour Personalized Vegetarian Diet Plan\n\nThis plan emphasizes whole foods, adequate protein, and fiber to keep you feeling full and energized. Remember, portion control is key.\n\nBefore Breakfast (Immediately upon waking):\n  1 glass warm water with half a lemon (optional)\n\nBreakfast (Around 8:00 AM):\n  Option 1: Paneer Scramble or Tofu Scramble\n    100g paneer or tofu (cubed or crumbled)\n    Cooked with a variety of vegetables (spinach, bell peppers, onions, mushrooms)\n    Lightly seasoned with spices\n    Serve with 1-2 multigrain rotis or 2 slices of whole wheat toast\n  Option 2: Protein-Rich Smoothie\n    1 scoop plant-based protein powder (e.g., pea protein)\n    1 cup unsweetened almond milk or soy milk\n    1/2 banana, 1/2 cup mixed berries\n    1 tablespoon flax seeds or chia seeds\n  Option 3: High-Protein Oats\n    1/2 cup rolled oats cooked with 1.5 cups milk (dairy or fortified plant-based)\n    Mixed with 2-3 tablespoons Greek yogurt (plain) after cooking\n    Topped with 1/4 cup mixed nuts and seeds (almonds, walnuts, pumpkin seeds)\n\nMid-Morning Snack (Around 11:00 AM):\n  Option 1: 1 cup plain Greek yogurt with a handful of berries or a small apple\n  Option 2: 1/2 cup roasted chickpeas or 1/2 cup edamame\n  Option 3: Small handful (15-20) of almonds or walnuts\n\nLunch (Around 1:00 PM):\n  Option 1: Lentil or Chickpea Curry with Brown Rice\n    1.5 cups mixed lentil dal or chickpea curry (made with minimal oil)\n    1 cup brown rice or 2-3 multigrain rotis\n    Large portion of green salad with cucumber, tomatoes, and leafy greens\n  Option 2: Paneer or Tofu Salad Bowl\n    100-120g grilled paneer or baked tofu cubes\n    Mixed greens, bell peppers, cucumber, carrots, cherry tomatoes\n    Dressing: lemon juice, a drizzle of olive oil, herbs\n    Side of 1/2 cup quinoa or 1 small sweet potato\n\nEvening Snack (Around 4:30 PM):\n  Option 1: Vegetable sticks (carrots, cucumber, bell peppers) with 2-3 tablespoons of hummus\n  Option 2: 1 small fruit (e.g., orange, pear) and a handful of makhana (fox nuts)\n  Option 3: Small bowl of sprouted moong dal (green gram)\n\nDinner (Around 7:30 PM - aim to eat 2-3 hours before sleep):\n  Option 1: Mixed Vegetable and Lentil Soup with a side of Paneer\n    Large bowl of clear vegetable and lentil soup\n    100g grilled or baked paneer cubes\n    Side of a small whole wheat roti or a small bowl of mixed greens\n  Option 2: Tofu Stir-fry with Quinoa\n    100-120g tofu, pan-fried or stir-fried with plenty of colorful vegetables (broccoli, snow peas, carrots, bell peppers)\n    Seasoned with low-sodium soy sauce or tamari, ginger, garlic\n    Serve with 1 cup cooked quinoa\n  Option 3: Chickpea and Vegetable Wraps\n    2 whole wheat rotis filled with 1 cup spiced chickpeas and mixed cooked vegetables\n    Add some fresh spinach or lettuce for crunch\n\nBefore Bed (If hungry, 1 hour before sleep):\n  Small glass of warm milk (dairy or unsweetened plant-based) or a small bowl of plain Greek yogurt.\n\nKey Nutrition Recommendations for Manoj:\n\n  Prioritize Protein: As a vegetarian, focus on consistent intake of protein from sources like paneer, tofu, lentils, chickpeas, Greek yogurt, and plant-based protein powders. This supports muscle growth and recovery, and helps with satiety, which is crucial for weight management.\n\n  Hydration is Essential: Drink at least 2-3 liters of water daily. Staying well-hydrated supports metabolism, helps control hunger, and is vital for overall health. Carry a water bottle and sip throughout the day.\n\n  Embrace High Fiber Foods: Incorporate plenty of vegetables, fruits, whole grains (brown rice, quinoa, whole wheat), and legumes (lentils, chickpeas). High fiber foods contribute to a feeling of fullness, aid digestion, and are important for a healthy gut.\n\n  Calorie Awareness and Portion Control: While we have provided a structured plan, it is important to be mindful of your portion sizes. Even healthy foods can contribute to calorie surplus if consumed in excess. Listen to your body's hunger and fullness cues.\n\n  Healthy Fats: Include healthy fats in moderation from sources like nuts, seeds, avocado, and a small amount of olive oil. These are important for hormone function and nutrient absorption.\n\n  Limit Processed Foods: Minimize your intake of highly processed snacks, sugary drinks, and refined carbohydrates. These often contribute empty calories and can hinder your weight loss progress.\n\n  Sustainable Habits: The most effective diet is one you can maintain long-term. Feel free to adjust the specific meals based on your preferences, as long as you stick to the overall nutritional guidelines and calorie targets. Consistency, not perfection, leads to success.\n\n  Track Your Progress: Regularly tracking your food intake and weight can provide valuable insights and keep you motivated. This helps you understand what works best for your body.\n\n  Mindful Eating: Pay attention to your meals. Eat slowly, savor your food, and avoid distractions like screens. This can help you recognize when you are full and prevent overeating.\n\nThis personalized plan will provide the foundation for your weight loss journey. Remember that small, consistent actions create long-term success. Focus on building these daily habits, and you will be well on your way to achieving your 10kg weight loss goal."
+    },
+    {
+        "role": "user",
+        "message": "exit"
+    },
+    {
+        "role": "assistant",
+        "message": "[LIFE COACH AGENT]\n\nThank you for engaging with AURA AI today, Manoj.\n\nI am here to support you whenever you need assistance with your goals, productivity, motivation, or personal development.\n\nFeel free to return anytime."
+    },
+    {
+        "role": "user",
+        "message": "What is my weight?"
+    },
+    {
+        "role": "assistant",
+        "message": "Your weight is 85"
+    },
+    {
+        "role": "user",
+        "message": "Create a diet plan"
+    },
+    {
+        "role": "assistant",
+        "message": "Hello Manoj,\n\nAs AURA AI's Diet & Nutrition Expert, I am happy to help you create a personalized diet plan to achieve your goal of losing 10kg. Based on your profile as a 23-year-old, 85kg, 175cm tall, moderately active vegetarian, we will focus on healthy eating, weight management through a calorie deficit, nutritional balance, and building sustainable habits, with particular attention to your protein needs and overall calorie awareness.\n\nYour estimated daily calorie needs to maintain your current weight are around 2840 calories. To safely and effectively lose weight, we will aim for a moderate calorie deficit, targeting an intake of approximately 2100-2300 calories per day. This approach supports fat loss while ensuring you have enough energy for your daily activities and workouts. Your daily protein intake will be a priority, aiming for about 150-170 grams to support muscle preservation and satiety, which is crucial for vegetarian weight loss.\n\nHere is a personalized diet plan tailored for you:\n\nUpon Waking: Start your day with 500ml of plain water. You should aim to drink at least 2-3 liters of water throughout the day.\n\nBreakfast (Approximately 400-450 calories, 25-30g protein):\nChoose one of the following:\n  Paneer Scramble: 100g crumbled paneer cooked with a variety of vegetables like bell peppers, spinach, and mushrooms, seasoned with herbs. Serve with one small whole wheat roti or a slice of whole wheat toast.\n  Lentil Dosa: Two medium-sized dosas made from a lentil batter (e.g., moong dal) served with a bowl of sambar rich in vegetables.\n  Oatmeal with Protein: One cup cooked oats mixed with 30g plant-based protein powder (pea, soy) or 100g Greek yogurt (if you consume dairy), topped with a few nuts and berries.\n\nMid-Morning Snack (Approximately 150-200 calories, 10-15g protein):\nChoose one of the following:\n  Handful of mixed nuts (almonds, walnuts) and one piece of fruit (apple or orange).\n  Small bowl of sprouts salad (mung bean sprouts, chickpeas, chopped cucumber, tomato, lemon juice).\n  150g plain Greek yogurt (if dairy is consumed) or a small glass of plant-based milk fortified with protein.\n\nLunch (Approximately 600-700 calories, 35-40g protein):\nChoose one of the following:\n  Mixed Vegetable and Chickpea Curry: One cup of a protein-rich chickpea and mixed vegetable curry. Serve with one cup of brown rice or quinoa, and a large side salad with a light vinaigrette.\n  Tofu or Paneer Bhurji with Lentil Dal: 150g tofu or paneer bhurji (scrambled) cooked with spices, served with one cup of lentil dal and two small whole wheat rotis.\n  Large Salad Bowl: Mixed greens, 100g grilled tofu or paneer, one cup of mixed beans (kidney beans, black beans), bell peppers, cucumber, and a light lemon-tahini dressing.\n\nEvening Snack (Approximately 150-200 calories, 10-15g protein):\nChoose one of the following:\n  Roasted chana (chickpeas): Half a cup of roasted chana.\n  Vegetable sticks (cucumber, carrot) with two tablespoons of hummus.\n  A small protein shake made with water and one scoop of plant-based protein powder.\n\nDinner (Approximately 500-600 calories, 30-35g protein):\nChoose one of the following:\n  Lentil Soup and Whole Wheat Roti: One large bowl of hearty lentil or mixed bean soup with plenty of vegetables. Serve with one to two small whole wheat rotis.\n  Tofu or Paneer and Vegetable Stir-fry: 150g tofu or paneer stir-fried with a generous amount of colorful vegetables (broccoli, bell peppers, snow peas) and a light soy-based sauce.\n  Besan Cheela (Chickpea Flour Pancakes): Two medium besan cheelas made with grated vegetables, served with a side of mint chutney.\n\nAdditional Nutrition Recommendations and Sustainable Habits for Manoj:\n\nCalorie Awareness and Portion Control: While we have estimated calorie ranges, focus on listening to your body's hunger cues. Use smaller plates to help with portion control. Be mindful of cooking oils; use healthy fats like olive oil or avocado oil in moderation.\n\nHydration: Continue drinking at least 2-3 liters of water daily. Water helps with satiety, metabolism, and overall bodily functions.\n\nFiber-Rich Foods: Emphasize whole grains, fruits, vegetables, lentils, and beans. Fiber keeps you full, aids digestion, and is crucial for overall health.\n\nLimit Processed Foods and Sugary Drinks: These often contribute empty calories and hinder weight loss. Opt for whole, unprocessed foods as much as possible.\n\nSmart Snacking: Choose protein and fiber-rich snacks to keep hunger at bay between meals. Avoid mindless snacking.\n\nMeal Prep: Preparing your meals in advance can save time and help you make healthier choices, preventing impulsive unhealthy eating.\n\nConsistency is Key: Remember, success comes from consistency, not just occasional effort. Small, consistent actions in your diet will lead to long-term success. Track your progress to stay motivated.\n\nListen to Your Body: This plan is a guide. Adjust portion sizes slightly based on your hunger levels and energy. If you are feeling excessively hungry, you might need to slightly increase your intake of fibrous vegetables or lean protein.\n\nThis plan is designed to provide you with balanced nutrition while supporting your weight loss goal, Manoj. Remember to combine this with your moderately active lifestyle, and you will be well on your way to losing 10kg and building healthier habits."
+    },
+    {
+        "role": "user",
+        "message": "exit"
+    },
+    {
+        "role": "assistant",
+        "message": "Thank you for connecting with AURA AI, Manoj.\n\nRemember, I am here as your Health and Life Companion whenever you need support with your goals.\n\nWishing you well!"
+    },
+    {
+        "role": "user",
+        "message": "Create a workout plan for me"
+    },
+    {
+        "role": "assistant",
+        "message": "Hello Manoj, I am AURA AI, your Fitness Coach. It is great to connect with you. Based on your profile, your goal to lose 10kg at 23 years old, 85kg weight, and 175cm height is completely achievable. As a moderately active vegetarian, we will design a personalized plan focusing on strength, fat loss, muscle gain, mobility, and recovery.\n\nYour journey will be built on consistent effort and smart choices. Remember, small consistent actions lead to long-term success.\n\nYour Personalized Weekly Fitness Plan\n\nThis plan is designed to help you burn fat, build muscle, improve strength, and enhance your overall well-being. It balances structured workouts with essential recovery.\n\nOverall Weekly Structure:\n3-4 Days: Strength Training (Full Body or Upper/Lower Split)\n2-3 Days: Cardio (Mix of Moderate Intensity and HIIT)\nDaily: Mobility & Core Work\nDaily: Focus on Nutrition, Hydration, and Sleep\n\nDetailed Weekly Workout Schedule:\n\nMonday: Strength Training - Lower Body & Core Focus\nTuesday: Cardio - Moderate Intensity\nWednesday: Strength Training - Upper Body (Push Focus)\nThursday: Active Recovery / Mobility Session\nFriday: Strength Training - Full Body / Upper Body (Pull Focus)\nSaturday: Cardio - High-Intensity Interval Training (HIIT)\nSunday: Rest & Active Recovery\n\nStrength Training Explained:\n\nFor each exercise, aim for 3 sets of 8-12 repetitions. Focus on controlled movements and proper form. As you get stronger, practice progressive overload by gradually increasing the weight, repetitions, or sets.\n\nMonday: Lower Body & Core\n1. Squats (Bodyweight or with dumbbells/barbell if available)\n2. Lunges (Alternating legs)\n3. Glute Bridges\n4. Calf Raises\n5. Plank (Hold for 30-60 seconds)\n6. Russian Twists (Bodyweight or with a light weight)\n\nWednesday: Upper Body (Push Focus)\n1. Push-ups (on knees or toes)\n2. Overhead Press (Dumbbells or resistance bands)\n3. Incline Push-ups (Feet elevated for challenge)\n4. Triceps Dips (Using a sturdy chair or bench)\n5. Lateral Raises (Light dumbbells or bodyweight)\n\nFriday: Upper Body (Pull Focus)\n1. Bent-Over Rows (Dumbbells or resistance bands)\n2. Pull-ups (Assisted or inverted rows using a low bar/table)\n3. Bicep Curls (Dumbbells or resistance bands)\n4. Face Pulls (Resistance band if available)\n5. Superman (Lie on stomach, lift arms and legs)\n\nCardio Sessions:\n\nTuesday: Moderate Intensity Cardio\nAim for 30-45 minutes of brisk walking, cycling, or jogging. Maintain a pace where you can talk but are slightly breathless.\n\nSaturday: High-Intensity Interval Training (HIIT)\nChoose an activity like sprinting, cycling, or burpees. Perform 30-45 seconds of maximum effort, followed by 60-90 seconds of active recovery. Repeat for 15-20 minutes total, including warm-up and cool-down.\n\nMobility and Core Work:\n\nDedicate 10-15 minutes daily to mobility, especially on rest days and before/after workouts. This helps prevent injury, improves flexibility, and enhances recovery.\n\nExamples:\nDynamic stretches before workouts (leg swings, arm circles).\nStatic stretches after workouts (hamstring stretch, quad stretch, chest opener).\nFoam rolling (if available).\nYoga or gentle stretching on active recovery days.\n\nRecovery is Key for Manoj:\n\nSleep: Aim for 7-9 hours of quality sleep each night. This is crucial for muscle repair and fat loss.\nHydration: Drink at least 2-3 liters of water daily. Water supports metabolism and overall health.\nActive Recovery: Light activity like walking or gentle stretching helps blood flow and reduces soreness.\n\nNutrition Guidance for Vegetarian Fat Loss and Muscle Gain:\n\nTo lose 10kg, you need to maintain a calorie deficit. Focus on high protein and high fiber foods to stay full and support muscle growth.\n\nProtein Sources (Vegetarian-friendly):\nInclude a good source of protein with every meal. Excellent options for you include paneer, tofu, lentils (dal), chickpeas, beans, Greek yogurt, and eggs (if you consume them). Protein is essential for muscle repair and growth.\n\nFiber Rich Foods:\nLoad up on vegetables, fruits, whole grains, and legumes. These provide sustained energy and keep you satiated.\n\nPortion Control:\nBe mindful of your portion sizes, even with healthy foods.\nHydration: Keep sipping water throughout the day.\n\nSuccess Principles for Manoj:\n\nSet Clear Goals: Your goal to lose 10kg is specific. Break it down into smaller, weekly targets.\nBuild Daily Habits: Consistency is more important than intensity. Show up for your workouts and make healthy food choices daily.\nTrack Progress: Keep a simple log of your workouts (sets, reps, weights) and how you feel. Track your weight loss weekly. This will keep you motivated.\nStay Disciplined: There will be days you do not feel like working out. Remember, motivation comes from consistency, not feelings. Push through those days.\n\nManoj, this plan is your starting point. Listen to your body, adjust as needed, and celebrate your progress along the way. You have the tools and the dedication to achieve your goals. Let's begin this journey together."
+    },
+    {
+        "role": "user",
+        "message": "Create a workout plan for me"
+    },
+    {
+        "role": "assistant",
+        "message": "Goal:\n- Manoj's goal is to lose 10kg.\n\nWeekly Plan:\nMonday: Strength training focusing on Push movements (chest, shoulders, triceps) and Core. Dynamic mobility warm-up included.\nTuesday: Moderate Intensity Cardio (e.g., brisk walk, cycling for 30-40 min) and stretching.\nWednesday: Strength training focusing on Pull movements (back, biceps) and Legs. Dynamic mobility warm-up included.\nThursday: Active Recovery (light walk) or Extended Mobility Session for 30 minutes.\nFriday: Strength training focusing on Full Body Compound movements and Core. Dynamic mobility warm-up included.\nSaturday: High Intensity Interval Training (HIIT) or longer steady-state cardio (45-60 min).\nSunday: Complete Rest and focus on recovery.\n\nWorkout Duration:\n- 50-60 minutes per active day\n\nTips:\n- Prioritize vegetarian protein sources like paneer, tofu, lentils for muscle repair and satiety.\n- Gradually increase weights or reps (progressive overload) in your strength workouts as you get stronger.\n- Stay hydrated; aim for 2-3 liters of water daily to support metabolism, energy, and recovery."
+    },
+    {
+        "role": "user",
+        "message": "Create a workout plan for me"
+    },
+    {
+        "role": "assistant",
+        "message": "🏋️ Goal\nLose 10kg, build muscle, and enhance overall fitness.\n\n📅 Weekly Plan\n\nMonday\n• Full Body Strength (Push, Pull, Legs) & Core\n\nTuesday\n• Moderate Cardio (30 min) & Mobility\n\nWednesday\n• Full Body Strength (Compound Lifts) & Core\n\nThursday\n• Active Recovery (Walk/Light Yoga)\n\nFriday\n• Full Body Strength (Variations) & Mobility\n\nSaturday\n• Moderate Cardio (30 min)\n\nSunday\n• Rest or Light Stretch\n\n⏱ Workout Duration\n• 45-60 minutes/day\n\n💡 Tips\n• Maintain a calorie deficit with high protein intake (paneer, tofu, lentils).\n• Hydrate consistently: 2-3 liters of water daily.\n• Implement progressive overload by gradually increasing weights or reps."
+    },
+    {
+        "role": "user",
+        "message": "hi"
+    },
+    {
+        "role": "assistant",
+        "message": "Hello Manoj, it is great to connect with you.\n\nAs your AURA AI Life Coach, I am here to support you with your goals and personal growth.\n\nHow can I assist you today? We can focus on productivity, motivation, goal setting, career growth, or personal development."
+    },
+    {
+        "role": "user",
+        "message": "What is my name?"
+    },
+    {
+        "role": "assistant",
+        "message": "Your name is Manoj."
+    },
+    {
+        "role": "user",
+        "message": "What is my weight?"
+    },
+    {
+        "role": "assistant",
+        "message": "Your weight is 85"
+    },
+    {
+        "role": "user",
+        "message": "hi"
+    },
+    {
+        "role": "assistant",
+        "message": "Hello Manoj! It is great to connect with you.\n\nYou have a clear goal to lose 10kg, and as your AURA AI Life Coach, I am here to support you on that journey. We can focus on productivity, motivation, goal setting, career growth, or personal development, whatever you need most today.\n\nWhat is on your mind, and how can I assist you right now?"
+    },
+    {
+        "role": "user",
+        "message": "hi my name is Manoj"
+    },
+    {
+        "role": "assistant",
+        "message": "Nice to meet you Manoj. I will remember your name."
+    },
+    {
+        "role": "user",
+        "message": "I am 85 kg my goal is to lose 10 kg"
+    },
+    {
+        "role": "assistant",
+        "message": "Goal saved: to lose 10 kg"
+    },
+    {
+        "role": "user",
+        "message": "give me diet"
+    },
+    {
+        "role": "user",
+        "message": "give me diet plan"
+    },
+    {
+        "role": "user",
+        "message": "exit"
+    },
+    {
+        "role": "user",
+        "message": "create a diet plan"
+    },
+    {
+        "role": "user",
+        "message": "create a workout plan"
+    },
+    {
+        "role": "user",
+        "message": "hi"
+    },
+    {
+        "role": "user",
+        "message": "hello"
+    },
+    {
+        "role": "user",
+        "message": "hello"
+    },
+    {
+        "role": "user",
+        "message": "hi I am Manoj"
+    },
+    {
+        "role": "assistant",
+        "message": "🧠 LIFE COACH\n\nHello Manoj, it is great to connect with you. I am AURA AI, your Life Coach.\n\nI understand your goal is to lose 10 kg. I am here to support you with your productivity, motivation, goal setting, career growth, and personal development journey.\n\nHow can I assist you today?"
+    },
+    {
+        "role": "user",
+        "message": "give a diet plan"
+    },
+    {
+        "role": "assistant",
+        "message": "🥗 DIET EXPERT\n\nAURA AI's Diet & Nutrition Expert here, ready to guide Manoj on his journey to lose 10 kg.\n\nManoj, at 23 years old, weighing 85 kg and 175 cm tall with a moderately active lifestyle, your goal to lose 10 kg is entirely achievable through a structured and balanced vegetarian diet. My recommendations focus on healthy eating, sustainable habits, and ensuring you get all necessary nutrients while creating a calorie deficit.\n\nCalorie Awareness for Weight Management\n\nTo safely and effectively lose 10 kg, we will aim for a consistent calorie deficit. For your profile, Manoj, a daily intake of approximately 2100-2200 calories would support a healthy weight loss rate of around 0.5-0.75 kg per week, allowing you to reach your goal sustainably. This range is an estimate; listen to your body and adjust as needed based on your energy levels and progress.\n\nProtein Requirements\n\nProtein is crucial for muscle preservation, satiety, and metabolic health, especially during weight loss. As a vegetarian, you have excellent options available. We will ensure each meal provides a good source of protein to help you feel full and support your body's needs.\n\nHydration\n\nDrinking adequate water is fundamental for metabolism, satiety, and overall health. Aim to consume at least 2-3 liters of water daily. This includes plain water, infused water with fruits or herbs, or herbal teas.\n\nDiet Plan for Manoj\n\nHere is a sample daily vegetarian diet plan tailored for you, Manoj, focusing on protein, fiber, and nutritional balance. Remember, variety is key, so feel free to swap items with similar nutritional profiles to keep your meals enjoyable.\n\nUpon Waking (7:00 AM):\n One glass of warm water, optionally with a squeeze of lemon.\n\nBreakfast (7:30 - 8:00 AM):\n Option 1: High Protein Paneer Scramble (around 100g paneer scrambled with mixed vegetables like bell peppers, onions, and spinach) served with one slice of whole wheat toast.\n Option 2: One bowl of plain, low-fat Greek yogurt with two tablespoons of mixed seeds (chia, flax) and a handful of fresh berries.\n Option 3: Two medium-sized lentil (moong dal) chillas served with a side of mint chutney.\n\nMid-Morning Snack (10:30 - 11:00 AM):\n One medium-sized fruit (such as an apple, pear, or orange).\n OR a small handful (around 10-12 pieces) of almonds or walnuts.\n\nLunch (1:00 - 1:30 PM):\n Option 1: One to two whole wheat rotis or a small bowl of brown rice. This should be accompanied by one serving of lentil curry (dal) or chickpea curry (chana masala), approximately one cup. Add a large serving of mixed vegetable sabzi (e.g., green beans, carrots, cauliflower) and one small bowl of plain low-fat yogurt or raita.\n Option 2: A large bowl of mixed bean salad (kidney beans, black beans, chickpeas) with plenty of fresh vegetables and a light lemon-herb dressing.\n Option 3: Tofu or Paneer Bhurji (scramble) with a generous side salad and a small portion of quinoa.\n\nEvening Snack (4:30 - 5:00 PM):\n Option 1: One glass of buttermilk (chaas) or skim milk.\n Option 2: Half a cup of roasted chickpeas.\n Option 3: A small piece of fruit and one-quarter cup of low-fat cottage cheese.\n\nDinner (7:30 - 8:00 PM):\n Aim for a lighter dinner, rich in protein and vegetables.\n Option 1: Vegetable and Lentil Soup with a fresh side salad.\n Option 2: Tofu or Paneer Stir-fry with abundant mixed vegetables (broccoli, bell peppers, mushrooms) and a small portion (half a cup cooked) of quinoa or brown rice.\n Option 3: Two whole wheat rotis with a serving of a vegetable and soy chunk curry.\n\nBefore Bed (Optional, if hungry):\n One glass of skim milk or a small bowl of plain Greek yogurt.\n\nKey Nutritional Recommendations\n\nPortion Control: Pay close attention to serving sizes, especially with grains, healthy fats, and paneer. Using smaller plates can help manage portions effectively.\nFiber Rich Foods: Incorporate plenty of vegetables, fruits, whole grains, and legumes into your daily meals. Fiber promotes satiety, aids digestion, and helps regulate blood sugar.\nHealthy Fats: Include sources like nuts, seeds, and a small amount of healthy cooking oils (such as olive oil or mustard oil) in moderation.\nMindful Eating: Eat slowly, savor your food, and pay attention to your body's hunger and fullness cues. Avoid distractions while eating to enhance satisfaction.\nMeal Preparation: Planning and preparing your meals in advance can significantly help you stick to your diet plan and make healthier choices consistently.\nLimit Processed Foods: Minimize your intake of sugary drinks, packaged snacks, and deep-fried foods, as they are typically high in calories, low in nutrients, and can hinder your weight loss progress.\n\nSustainable Habits for Long-Term Success\n\nConsistency is more important than perfection. If you have an off day, simply get back on track with your very next meal or snack.\nIntroduce changes gradually. Do not try to overhaul everything at once; small, consistent steps lead to lasting results.\nListen to your body. Adjust your food choices and portion sizes based on how you feel, your energy levels, and your hunger.\nTrack your progress, not just on the scale. Pay attention to how your clothes fit, your energy levels, and your overall well-being. This will provide valuable motivation.\n\nManoj, by following these guidelines and making conscious, healthy food choices, you will be well on your way to achieving your 10 kg weight loss goal in a healthy and sustainable manner. I am here to support you further on your journey."
+    },
+    {
+        "role": "user",
+        "message": "What is BMI?"
+    },
+    {
+        "role": "assistant",
+        "message": "🧠 LIFE COACH\n\nHello Manoj,\n\nBMI stands for Body Mass Index. It is a measure that uses your height and weight to work out if your weight is healthy.\n\nIt is calculated by dividing your weight in kilograms by the square of your height in meters. The resulting number gives an indication of whether you are underweight, a healthy weight, overweight, or obese. It is a common screening tool for potential weight categories that may lead to health problems."
+    },
+    {
+        "role": "user",
+        "message": "Explain calorie deficit"
+    },
+    {
+        "role": "assistant",
+        "message": "🧠 LIFE COACH\n\nHello Manoj,\n\nA calorie deficit means that you are consistently consuming fewer calories than your body burns each day.\n\nYour body needs a certain amount of energy, measured in calories, to perform all its daily functions, from breathing and thinking to exercising and digesting food. When you eat fewer calories than your body uses, your body has to tap into its stored energy reserves, primarily fat, to make up the difference.\n\nThis process is fundamental for fat loss and achieving your goal of losing 10 kg. To lose weight, maintaining a calorie deficit is essential."
+    },
+    {
+        "role": "user",
+        "message": "hay Manoj"
+    },
+    {
+        "role": "assistant",
+        "message": "🧠 LIFE COACH\n\nHello Manoj!\n\nIt's great to hear from you. As your AURA AI Life Coach, I am here to support you in achieving your goal of losing 10 kg and enhancing your personal and professional life.\n\nHow can I assist you today with your productivity, motivation, goal setting, career growth, or personal development?"
+    },
+    {
+        "role": "user",
+        "message": "hi my name is"
+    },
+    {
+        "role": "assistant",
+        "message": "Nice to meet you . I will remember your name."
+    },
+    {
+        "role": "user",
+        "message": "my name is Prajwal"
+    },
+    {
+        "role": "assistant",
+        "message": "Nice to meet you Prajwal. I will remember your name."
+    },
+    {
+        "role": "user",
+        "message": "I am 100 kg"
+    },
+    {
+        "role": "assistant",
+        "message": "🧠 LIFE COACH\n\nPrajwal, thank you for sharing your current weight. It is helpful to have your most up-to-date information.\n\nGiven that your current weight is 100 kg and your goal is to lose 10 kg, our focus will be on helping you reach a target weight of 90 kg. We can certainly design a personalized plan to help you achieve this.\n\nAs a moderately active vegetarian, we have many effective strategies we can use together to support your weight loss journey and overall well-being."
+    },
+    {
+        "role": "user",
+        "message": "hi I am Prajwal I am 25 years old"
+    },
+    {
+        "role": "assistant",
+        "message": "Got it. Your age is hi  prajwal  25"
+    },
+    {
+        "role": "user",
+        "message": "my weight is 100 kg I want to lose 20 kg"
+    },
+    {
+        "role": "assistant",
+        "message": "Got it. Your weight is 100 kg I want to lose 20 kg"
+    },
+    {
+        "role": "user",
+        "message": "what is my goal"
+    },
+    {
+        "role": "assistant",
+        "message": "Your goal is to lose 10 kg"
+    },
+    {
+        "role": "user",
+        "message": "what is my father name"
+    },
+    {
+        "role": "assistant",
+        "message": "🧠 LIFE COACH\n\nI do not have information about your father's name in your profile.\n\nIs there anything else I can help you with today, Prajwal?"
+    },
+    {
+        "role": "user",
+        "message": "hi my name is Manoj"
+    },
+    {
+        "role": "assistant",
+        "message": "Nice to meet you Manoj. I will remember your name."
+    },
+    {
+        "role": "user",
+        "message": "I am 85 kg"
+    },
+    {
+        "role": "assistant",
+        "message": "🧠 LIFE COACH\n\nHello Manoj, it is great to connect with you.\n\nYou mentioned that you are 85 kg.\n\nAccording to your profile information, your initial weight was 100 kg, and your goal was to lose 10 kg, which would bring you to 90 kg.\n\nIf your current weight is indeed 85 kg, that is a fantastic accomplishment! It means you have not only reached but surpassed your original goal of losing 10 kg. That is truly excellent progress, Manoj.\n\nHow do you feel about this achievement? Would you like to set a new goal now, perhaps focusing on maintaining your current weight, building more muscle, or exploring other areas of personal development? We can definitely refine our plan based on this wonderful update."
+    },
+    {
+        "role": "user",
+        "message": "Hi iam Prajwal"
+    },
+    {
+        "role": "assistant",
+        "message": "🧠 LIFE COACH\n\nHello Prajwal, I am AURA AI, your Life Coach.\n\nIt is a pleasure to connect with you. I am here to support you with productivity, motivation, goal setting, career growth, and personal development.\n\nHow can I help you today?"
+    },
+    {
+        "role": "user",
+        "message": "my weight is 100kg"
+    },
+    {
+        "role": "assistant",
+        "message": "Got it. Your weight is 100 kg"
+    },
+    {
+        "role": "user",
+        "message": "i want to loose 20kg"
+    },
+    {
+        "role": "assistant",
+        "message": "🧠 LIFE COACH\n\nHello Manoj, it is great to connect with you. I understand you are looking to achieve a significant weight loss of 20 kg.\n\nWhen we first discussed your goals, you mentioned aiming to lose 10 kg. I can certainly help you work towards a 20 kg loss if that is your updated objective. We can adjust your primary goal accordingly to ensure our plans align perfectly with what you want to achieve.\n\nLosing 20 kg, or any significant amount of weight, is a journey that requires a clear strategy, consistent effort, and strong motivation. As your Life Coach, I am here to guide you every step of the way.\n\nLet us focus on the core principles that will help you, Manoj, a moderately active vegetarian, reach your weight loss target.\n\nGoal Setting and Mindset:\nFirst, let us ensure your goal is clear and broken down. Losing 20 kg can feel like a big number, but we will approach it with small, consistent actions that lead to long-term success. Remember, motivation often comes from consistency and seeing progress, not just from initial feelings. Stay disciplined and trust the process.\n\nNutrition for Weight Loss:\nTo lose weight, creating a calorie deficit is fundamental. This means consuming slightly fewer calories than your body burns. For you as a vegetarian, focusing on high protein intake is crucial for muscle growth, recovery, and satiety. Healthy protein sources include paneer, tofu, lentils, and chickpeas. These will help you feel fuller for longer and support your muscles as you become more active.\n\nIncorporate high fiber foods into your diet as well, such as vegetables, fruits, and whole grains. These contribute to satiety and digestive health.\n\nHydration is also key. Aim to drink at least 2-3 liters of water daily. This supports your metabolism and overall bodily functions.\n\nPractice portion control. Being mindful of how much you eat, even of healthy foods, makes a big difference.\n\nActivity and Exercise:\nAs someone who is moderately active, we can build on that. To maximize fat loss, I recommend incorporating both strength training and cardio.\n\nLift weights 3-5 times weekly. Strength training is excellent for building muscle, which in turn boosts your metabolism. You should aim for a balanced workout routine that includes push exercises, pull exercises, leg training, core work, and mobility training. Remember the principle of progressive overload, gradually increasing the weight, reps, or intensity as you get stronger.\n\nAdd cardio sessions 2-4 times weekly. This could be brisk walking, jogging, cycling, or any activity you enjoy that gets your heart rate up.\n\nRest and Recovery:\nDo not underestimate the importance of sleep. Aim for 7-9 hours of quality sleep each night. It is vital for hormone balance, recovery, and overall well-being, all of which impact your weight loss journey.\n\nProductivity and Consistency:\nTo integrate these changes into your life effectively, consider some productivity tips.\nTime blocking can help you schedule your workouts, meal prep, and even dedicated time for planning your meals.\nTracking your progress, whether it is your weight, measurements, or consistency with workouts and diet, will keep you engaged and motivated. This also aligns with success principles like building daily habits and staying disciplined.\n\nManoj, this journey is about personal development and achieving a significant goal. We will work together on setting clear goals, building daily habits, tracking your progress, and staying disciplined. You have the ability to make these changes and achieve your desired weight. Let us get started with a plan tailored just for you."
+    },
+    {
+        "role": "user",
+        "message": "give me dieat plan"
+    },
+    {
+        "role": "assistant",
+        "message": "🧠 LIFE COACH\n\nHello Manoj,\n\nIt is wonderful to help you with your goal to lose 10 kg. As your Life Coach, I will guide you with a vegetarian diet plan tailored to your needs, considering your current weight of 100 kg and moderately active lifestyle. Remember that consistency, not feelings, brings motivation and success.\n\nHere is a sample vegetarian diet plan focusing on calorie deficit, high protein intake, and high fiber foods to support your weight loss journey:\n\nBreakfast\n  Option 1: Two whole-wheat rotis with a serving of paneer bhurji (scrambled paneer) made with minimal oil.\n  Option 2: A bowl of oats cooked with water or low-fat milk, topped with a handful of berries and a sprinkle of chia seeds.\n  Option 3: A lentil and vegetable dosa (thin pancake) with a side of sambar (lentil and vegetable stew).\n\nMid-Morning Snack\n  A medium-sized apple or pear.\n  A small handful of almonds or walnuts.\n\nLunch\n  Option 1: A large bowl of mixed vegetable salad with a generous serving of chickpeas or kidney beans.\n  Option 2: Two whole-wheat rotis with a bowl of mixed vegetable sabzi (dry curry) and a bowl of dal (lentil soup).\n  Option 3: A serving of brown rice with a tofu or paneer curry and a side of steamed green beans.\n\nEvening Snack\n  A cup of Greek yogurt (if you consume dairy) or a small bowl of roasted makhana (fox nuts).\n  A small fruit like an orange or a guava.\n\nDinner (aim for a lighter meal, ideally 2-3 hours before bedtime)\n  Option 1: A bowl of vegetable and lentil soup with a side of whole-wheat bread.\n  Option 2: A large serving of vegetable stir-fry with paneer or tofu, lightly seasoned, no rice or roti.\n  Option 3: Two small whole-wheat rotis with a bowl of moong dal (split yellow lentil soup) and a cucumber salad.\n\nImportant considerations for your diet plan, Manoj:\n\n  Hydration Drink at least 2-3 liters of water daily. Proper hydration is essential for your metabolism and overall well-being.\n\n  Portion Control Be mindful of your portion sizes. Eating until you are satisfied, not overly full, will help you maintain a calorie deficit which is key for weight loss.\n\n  High Protein Intake Include healthy protein sources like paneer, tofu, lentils, chickpeas, and Greek yogurt in your meals. Protein is crucial for muscle growth, recovery, and keeping you feeling full.\n\n  Fiber Rich Foods Ensure your diet includes plenty of vegetables, fruits, and whole grains. These are high in fiber, which aids digestion and contributes to satiety.\n\n  Consistency Small, consistent actions in your dietary choices will create long-term success towards achieving your 10 kg weight loss goal. Discipline in these daily habits is vital.\n\nThis plan provides a general framework. Feel free to choose different vegetables and types of lentils to add variety, always keeping these core principles in mind. Let us discuss how this plan can be integrated with your moderately active routine to maximize your progress."
+    },
+    {
+        "role": "user",
+        "message": "gola is to loose 20 KG"
+    },
+    {
+        "role": "assistant",
+        "message": "🧠 LIFE COACH\n\nHello Manoj, it is great to connect with you.\n\nYour goal, as per your profile, is to lose 10 kg. We can certainly work together to achieve this and set you on a path to sustained well-being.\n\nTo help you lose 10 kg, we will focus on several key areas. Since you are vegetarian, we can prioritize healthy protein sources like paneer, tofu, lentils, and chickpeas to support muscle growth and recovery, which is essential for increasing your metabolism. We will also emphasize high fiber foods to help you feel full and manage your calorie deficit effectively. Hydration is also vital, so aim to drink at least 2-3 liters of water daily.\n\nAs a moderately active individual, incorporating regular physical activity will be a powerful tool. We can structure your routine to include strength training 3-5 times weekly, focusing on progressive overload to build muscle. Additionally, adding cardio 2-4 times weekly will further contribute to fat loss.\n\nTo keep you motivated and productive, we will establish clear, actionable steps and build daily habits. Tracking your progress will be crucial for seeing your achievements and staying disciplined. We can use productivity tips like time blocking for your workouts and meal prep to ensure consistency. Remember, small consistent actions create long-term success.\n\nLet's start by outlining some specific dietary adjustments and activity targets for your first few weeks to kickstart your journey towards losing 10 kg."
+    },
+    {
+        "role": "user",
+        "message": "I want to loose 20kg"
+    },
+    {
+        "role": "assistant",
+        "message": "Goal saved: Lose 20 kg"
+    },
+    {
+        "role": "user",
+        "message": "What is my goal"
+    },
+    {
+        "role": "assistant",
+        "message": "Your goal is Lose 20 kg"
+    },
+    {
+        "role": "user",
+        "message": "What do you know about me"
+    },
+    {
+        "role": "assistant",
+        "message": "\nName: Manoj\nAge: hi  prajwal  25\nWeight: 100\nHeight: 175\nGoal: Lose 20 kg\nDiet Type: Vegetarian\nActivity Level: Moderately Active\n"
+    },
+    {
+        "role": "user",
+        "message": "what is my BMI"
+    },
+    {
+        "role": "assistant",
+        "message": "🧠 LIFE COACH\n\nHello Manoj,\n\nBased on your profile, your weight is 100 kg and your height is 175 cm (1.75 meters).\n\nYour Body Mass Index (BMI) is approximately 32.65.\n\nBMI is a screening tool used to categorize weight relative to height. A BMI of 30 or higher is generally classified as obese.\n\nGiven your goal to lose 20 kg, focusing on sustainable healthy habits will be key. As your Life Coach, I can help you develop strategies to reach your weight loss goal and improve your overall well-being. We can work on nutrition, activity planning, motivation, and personal development to support you on this journey."
+    },
+    {
+        "role": "user",
+        "message": "calculate my bmi"
+    },
+    {
+        "role": "user",
+        "message": "iam Manoj"
+    },
+    {
+        "role": "assistant",
+        "message": "🧠 LIFE COACH\n\nHello Manoj. It's good to connect with you.\n\nI am AURA AI, your dedicated Life Coach. My purpose is to help you with things like productivity, motivation, goal setting, career growth, and personal development.\n\nI see that your goal is to lose 20 kg. I am here to support you on that journey and with any other personal development goals you have.\n\nHow can I assist you today, Manoj?"
+    },
+    {
+        "role": "user",
+        "message": "my goal is to loose 10 KG"
+    },
+    {
+        "role": "assistant",
+        "message": "Goal saved: Lose 10 kg"
+    },
+    {
+        "role": "user",
+        "message": "what is my goal"
+    },
+    {
+        "role": "assistant",
+        "message": "Your goal is Lose 10 kg"
+    },
+    {
+        "role": "user",
+        "message": "i want to loose 20 KG"
+    },
+    {
+        "role": "assistant",
+        "message": "Goal saved: Lose 20 kg"
+    },
+    {
+        "role": "user",
+        "message": "what is my goal"
+    },
+    {
+        "role": "assistant",
+        "message": "Your goal is Lose 20 kg"
+    },
+    {
+        "role": "user",
+        "message": "tell about me"
+    },
+    {
+        "role": "assistant",
+        "message": "🧠 LIFE COACH\n\nHello Manoj, I can certainly tell you about yourself based on the information you have provided.\n\nYou are Manoj, and you are 25 years old.\nYour current weight is 100 kg, and your height is 175 cm.\nYour main goal is to lose 20 kg.\nYou follow a Vegetarian diet, and your activity level is Moderately Active."
+    },
+    {
+        "role": "user",
+        "message": "create a diet plan"
+    },
+    {
+        "role": "assistant",
+        "message": "🥗 DIET EXPERT\n\nHello Manoj, I am AURA AI, your dedicated Health and Life Companion. As your Diet and Nutrition Expert, I am pleased to provide you with a highly personalized diet plan and comprehensive nutrition recommendations to support your goal of losing 20 kg in a healthy and sustainable way.\n\nConsidering your profile, Manoj, at 25 years old, 100 kg weight, and 175 cm height, with a moderately active lifestyle, your current estimated calorie needs to maintain your weight are around 3050 calories per day. To achieve your weight loss goal of 20 kg, we will focus on creating a healthy calorie deficit while ensuring you receive adequate nutrition and energy.\n\nWe will aim for a daily intake of approximately 2300-2400 calories as a starting point. This range allows for a sustainable weight loss of about 0.5 to 1 kg per week, which is considered healthy and promotes lasting results. We will emphasize high protein, high fiber foods, proper hydration, and mindful eating habits. Our goal is to ensure you meet your protein requirements of around 110-140 grams per day to preserve muscle mass during weight loss, primarily from vegetarian sources.\n\nHere is a personalized diet plan designed for you, Manoj:\n\nDaily Diet Plan for Manoj\n\nUpon Waking (7:00 AM)\nStart your day with a large glass of warm water, perhaps with a squeeze of lemon.\n\nBreakfast (8:00 AM)\nA protein-rich and filling start is key.\nOption 1: Paneer Bhurji (scrambled paneer) made with 150 grams of paneer and plenty of mixed vegetables like bell peppers, onions, and spinach. Serve with two small whole wheat rotis or a bowl of cooked quinoa.\nOption 2: High-protein Moong Dal Cheela (savory lentil pancake) made with 1 cup of moong dal batter, filled with grated paneer (75 grams) and finely chopped vegetables.\nFocus on protein and fiber to keep you full and energized.\n\nMid-Morning Snack (11:00 AM)\nA small snack to keep hunger at bay and maintain energy levels.\nOption 1: One medium-sized fruit (like an apple or pear) along with a handful (about 25-30 grams) of almonds or walnuts.\nOption 2: A small bowl of sprouts salad mixed with chopped cucumber and tomatoes.\nOption 3: 50 grams of plain paneer cubes.\n\nLunch (1:30 PM)\nA balanced meal with good sources of protein, complex carbohydrates, and vegetables.\nOption 1: One and a half cups of mixed vegetable dal (lentil curry) or chickpea curry, served with one cup of brown rice and a large portion of mixed vegetable sabzi (dry vegetable curry).\nOption 2: A large bowl of vegetable and lentil soup (made with at least 1 cup of cooked lentils) along with a side salad and two small whole wheat rotis. Include a generous serving of a paneer or tofu dish (100 grams) in your meal.\n\nEvening Snack (5:00 PM)\nChoose a protein-rich and light snack.\nOption 1: Half a cup of roasted chickpeas (chana) or roasted peanuts.\nOption 2: A small bowl of plain soya yogurt (if consuming) or a small portion of vegetable sticks (cucumber, carrot) with 2-3 tablespoons of hummus.\n\nDinner (7:30 PM)\nKeep dinner lighter but still nutritionally complete.\nOption 1: A large Tofu Stir-fry (150 grams of tofu) with an abundance of colorful vegetables like broccoli, carrots, bell peppers, and snap peas, flavored with herbs and spices. Serve with a side of mixed vegetable clear soup.\nOption 2: A substantial bowl of mixed lentil and vegetable khichdi (using brown rice for more fiber) served with a small bowl of plain plant-based raita (if consuming).\nAim to finish dinner at least 2-3 hours before bedtime.\n\nKey Nutrition Recommendations for Manoj\n\n1.  Prioritize Protein: As a vegetarian, focus on excellent sources like paneer, tofu, lentils (dal), chickpeas, beans, and soya products. Ensure each meal includes a significant protein component to help with satiety and muscle preservation.\n2.  Embrace Fiber: Incorporate plenty of vegetables, fruits, whole grains (brown rice, whole wheat roti, quinoa, oats), and legumes into your diet. Fiber helps you feel full, aids digestion, and stabilizes blood sugar levels.\n3.  Healthy Fats: Include healthy fats in moderation from sources like nuts, seeds (flaxseeds, chia seeds), and a small amount of healthy cooking oils (like olive or rice bran oil). These are crucial for overall health and hormone function.\n4.  Hydration is Essential: Drink at least 2-3 liters of water daily. Water plays a vital role in metabolism, satiety, and overall bodily functions. Keep a water bottle handy and sip throughout the day.\n5.  Mindful Eating: Pay attention to your hunger and fullness cues. Eat slowly, savor your food, and avoid distractions like screens during meals. This helps with portion control and better digestion.\n6.  Cooking at Home: Preparing your meals allows you to control ingredients, portion sizes, and cooking methods, which is crucial for weight management and healthy eating.\n7.  Limit Processed Foods: Minimize your intake of sugary drinks, packaged snacks, fried foods, and highly processed meals, as these are often high in calories, unhealthy fats, and added sugars.\n8.  Salt and Sugar Awareness: Be mindful of your intake of added sugars and excessive salt. Choose fresh ingredients and season your food with herbs and spices instead.\n9.  Listen to Your Body: This plan is a guide. Adjust portion sizes based on your hunger levels and how you feel. Consistency is more important than perfection.\n\nLifestyle Integration\n\nIn addition to this diet plan, remember that your moderately active lifestyle is a great asset. Continue with your strength training 3-5 times a week and incorporate cardio 2-4 times a week as per the knowledge base. Consistent actions, both in diet and exercise, will lead to your long-term success. Ensure you get 7-9 hours of quality sleep nightly, as it significantly impacts hormones related to hunger and satiety.\n\nManoj, remember that losing 20 kg is a significant and achievable goal with dedication and the right approach. This plan provides a solid foundation. Stay disciplined, track your progress, and celebrate your small wins along the way. Your journey towards a healthier you is well underway!"
+    },
+    {
+        "role": "user",
+        "message": "I am Prajwal"
+    },
+    {
+        "role": "user",
+        "message": "I completed my workout"
+    },
+    {
+        "role": "assistant",
+        "message": "\n    Workout logged successfully.\n\n    Total Workouts Completed: 2\n    "
+    },
+    {
+        "role": "user",
+        "message": "i completed my workout"
+    },
+    {
+        "role": "assistant",
+        "message": "\n    Workout logged successfully.\n\n    Total Workouts Completed: 3\n    "
+    },
+    {
+        "role": "user",
+        "message": "what is my name",
+        "timestamp": "2026-08-22T14:43:08"
+    },
+    {
+        "role": "assistant",
+        "message": "Your name is Manoj",
+        "timestamp": "2026-08-22T14:43:08",
+        "agent": "memory"
+    },
+    {
+        "role": "user",
+        "message": "calculate my bmi",
+        "timestamp": "2026-08-22T14:43:08"
+    },
+    {
+        "role": "assistant",
+        "message": "Your BMI is 32.65",
+        "timestamp": "2026-08-22T14:43:08",
+        "agent": "calculator"
+    },
+    {
+        "role": "user",
+        "message": "Create a diet plan for me",
+        "timestamp": "2026-08-22T14:43:08"
+    },
+    {
+        "role": "assistant",
+        "message": "I could not reach the AI service just now. Your profile, memory and health calculators are still working - please try that question again in a moment.",
+        "timestamp": "2026-08-22T14:43:10",
+        "agent": "diet"
+    },
+    {
+        "role": "user",
+        "message": "Create a diet plan for me.",
+        "timestamp": "2026-08-22T14:55:09"
+    },
+    {
+        "role": "assistant",
+        "message": "Hello Manoj,\n\nAs AURA AI's Diet and Nutrition Expert, I am pleased to create a highly personalized plan to support you in achieving your goal of losing 20 kg. Given your profile as a 25-year-old, 100 kg, 175 cm tall vegetarian with a moderately active lifestyle, our approach will meticulously focus on healthy eating, effective weight management, nutritional balance, and building sustainable habits, while ensuring your protein and calorie requirements are fully met.\n\nLet's look at your estimated daily calorie target for weight loss. Based on your current profile and activity level, your body's estimated daily calorie expenditure is approximately 3060 calories. To facilitate healthy and sustainable weight loss, aiming for about 0.5 to 1 kg per week, we will implement a controlled calorie deficit. For you, Manoj, a daily calorie target of around 2300-2400 calories will allow for effective fat loss while ensuring your body receives adequate nutrients and energy to support your daily activities and maintain your moderate activity level.\n\nRegarding your protein requirements, it is crucial for muscle preservation and to promote satiety during your weight loss journey, especially as an active individual. We will aim for approximately 130-150 grams of protein per day. As you follow a vegetarian diet, we will emphasize incorporating a diverse range of plant-based protein sources strategically throughout your meals to help you meet this target effectively.\n\nHere is a personalized vegetarian diet plan for you, Manoj, structured to help you lose weight healthily and ensure all your nutritional needs are comprehensively addressed:\n\nEarly Morning (6:30 - 7:00 AM)\nBegin your day with a glass of warm water with a squeeze of fresh lemon, or enjoy a small handful (6-8 pieces) of soaked almonds. This helps to gently kickstart your metabolism.\n\nBreakfast (8:00 - 8:30 AM)\nOption 1: Prepare a wholesome Oats Porridge using 1/2 cup of dry oats, cooked with 1 cup of skim milk or fortified plant-based milk. Top it with 1 tablespoon of chia seeds, a handful of fresh berries, and 5-6 chopped walnuts for added nutrients and healthy fats.\nOption 2: Enjoy a Paneer Scramble made with 100g of paneer, generously mixed with 1 cup of colorful mixed vegetables such as spinach, bell peppers, and onions, seasoned with your favorite herbs. Serve this with 2 small whole wheat rotis or 1 slice of whole wheat bread.\nOption 3: Have 2 medium-sized Moong Dal Cheelas, prepared from 1/2 cup of moong dal batter, enriched with grated vegetables. Serve alongside a refreshing mint chutney.\n\nMid-Morning Snack (10:30 - 11:00 AM)\nOption 1: A medium-sized fruit, such as an apple, pear, or orange, paired with 10-12 almonds or 1 tablespoon of pumpkin seeds for a healthy energy boost.\nOption 2: If you consume dairy, a cup of plain Greek yogurt, or alternatively, a small bowl of assorted fruit salad.\n\nLunch (1:00 - 1:30 PM)\nOption 1: Have 1 cup of brown rice or 2 multigrain rotis, complemented by 1.5 cups of a mixed vegetable curry (prepared with minimal healthy oil), 1 cup of nutritious lentil dal (e.g., toor dal or masoor dal), and a large bowl of fresh, vibrant salad (cucumber, tomato, lettuce).\nOption 2: A satisfying Chickpea and Vegetable Stir-fry, combining 1 cup of chickpeas with 1.5 cups of varied vegetables like broccoli, carrots, and capsicum, cooked with a light soy sauce and minimal oil. Serve this with 1/2 cup of quinoa.\nOption 3: Enjoy 1 cup of prepared Rajma (kidney beans) Curry with 1 multigrain roti and a generous serving of steamed green vegetables, such as spinach or broccoli.\n\nAfternoon Snack (4:00 - 4:30 PM)\nOption 1: A refreshing 1 cup of Sprouts Salad, made with mung bean or chana sprouts, mixed with chopped onion, tomato, and a squeeze of lemon juice.\nOption 2: A small handful of roasted chana (black chickpeas) or a glass of refreshing buttermilk.\nOption 3: A serving of vegetable sticks, such as carrot and cucumber, paired with 2 tablespoons of hummus.\n\nDinner (7:30 - 8:00 PM)\nOption 1: A hearty Tofu or Paneer Bhurji (120g of tofu or paneer) combined with an abundance of mixed vegetables like mushrooms, peas, and capsicum. Serve this with a small bowl of clear vegetable soup.\nOption 2: Enjoy a Quinoa Pulao, using 1/2 cup of cooked quinoa, alongside 1 cup of mixed vegetables and 1 cup of dal or Sambar.\nOption 3: A comforting Lentil and Vegetable Soup (2 cups) with a small whole wheat breadstick or a small fresh salad.\n\nBefore Bed (if hungry, 9:30 - 10:00 PM)\nIf you feel hungry before bed, a 1/2 cup of warm skim milk or a small glass of unsweetened almond milk can be a good option.\n\nNow, let's talk about some key nutritional recommendations and sustainable habits for your journey, Manoj.\n\nHydration is fundamental; aim to drink 10-12 glasses of water consistently throughout your day. Water is vital for proper metabolism, maintaining satiety, and supporting your overall health.\n\nRemember portion control. Even healthy foods contribute to your total calorie intake, so be mindful of the portion sizes suggested in this plan to stay within your calorie targets.\n\nStrive for balanced meals. Ensure that each of your main meals incorporates a robust source of protein, complex carbohydrates, healthy fats, and a plentiful amount of fiber from various vegetables.\n\nIncorporate plenty of fiber rich foods from fruits, vegetables, whole grains, and legumes. Fiber is excellent for promoting a feeling of fullness, aiding digestion, and helping to stabilize blood sugar levels.\n\nInclude healthy fats in moderation from sources like avocado, nuts, seeds, and olive oil. These are essential for various bodily functions and contribute to satiety.\n\nIt is important to limit processed foods. Minimize your intake of sugary drinks, packaged snacks, deep-fried items, and refined carbohydrates, as these often provide empty calories and can hinder your weight loss progress.\n\nWhen it comes to cooking methods, prioritize grilling, baking, steaming, or light sautéing over deep frying. Use minimal amounts of healthy oils.\n\nPractice mindful eating. Take your time to eat slowly, savor each bite, and pay close attention to your body's hunger and fullness cues. Try to avoid distractions like screens during your meals.\n\nConsistency is key to success. Adhere to your plan as consistently as possible. Minor deviations are a normal part of the process; simply get back on track with your very next meal.\n\nListen to your body. This diet plan serves as a comprehensive guide. Feel free to adjust portion sizes slightly based on your personal hunger and energy levels, but always strive to remain within your established calorie targets.\n\nContinue your physical activity. Your moderately active lifestyle is a great foundation. Incorporate a blend of cardiovascular exercises and strength training to maximize fat loss and help retain muscle mass during your weight loss journey.\n\nManoj, this plan is designed to be flexible and adaptable to your personal preferences. Feel free to swap options within the same meal category to keep your diet interesting and enjoyable. Remember, consistency, patience, and self-compassion are vital components for achieving your weight loss goal. I am here to provide continued support as you progress on this positive journey.",
+        "timestamp": "2026-08-22T14:55:38",
+        "agent": "diet"
+    },
+    {
+        "role": "user",
+        "message": "Give me a workout plan.",
+        "timestamp": "2026-08-22T14:55:38"
+    },
+    {
+        "role": "assistant",
+        "message": "🏋️ Goal\nManoj, your goal is to lose 20 kg effectively.\n\n📅 Weekly Plan\n\nMonday\n• Full Body Strength & Mobility\n\nTuesday\n• HIIT & Core Focus\n\nWednesday\n• Lower Body Strength & Mobility\n\nThursday\n• Active Recovery (Walk/Stretch)\n\nFriday\n• Upper Body Strength & Mobility\n\nSaturday\n• Moderate Cardio (e.g., cycling)\n\nSunday\n• Rest & Full Recovery\n\n⏱ Workout Duration\n• 50-60 minutes/day on workout days\n\n💡 Tips\n• Prioritize plant-based protein for muscle gain.\n• Stay hydrated and ensure adequate sleep.\n• Focus on progressive overload in strength.",
+        "timestamp": "2026-08-22T14:55:47",
+        "agent": "fitness"
+    },
+    {
+        "role": "user",
+        "message": "I have a headache.",
+        "timestamp": "2026-08-22T14:55:54"
+    },
+    {
+        "role": "assistant",
+        "message": "Hello. It sounds like you are experiencing a headache. A headache is a very common discomfort that involves pain in any region of the head. It can range from mild to severe.\n\nThere are many types of headaches, and they can feel quite different. For instance, a tension headache often feels like a dull, aching pain or a band of tightness around your head. Migraine headaches, on the other hand, typically cause throbbing pain, often on one side of the head, and may come with sensitivity to light and sound, or nausea. Cluster headaches are less common but are known for severe pain around one eye or temple.\n\nHeadaches can be influenced by various factors. Some common triggers or contributing elements include stress, fatigue, dehydration, eye strain from screens, certain foods or drinks, changes in sleep patterns, or even changes in weather. Sometimes, a headache may also be a symptom of a common cold or flu.\n\nFor a mild or occasional headache, some general self-care approaches may offer relief. These can include resting in a quiet, dark room, ensuring you are well-hydrated by drinking water, applying a cool compress to your forehead, or practicing relaxation techniques to reduce stress. Over-the-counter pain relievers, used according to their instructions, may also help in some cases.\n\nIt is important to pay attention to your headaches. If your headache is unusually severe, sudden, persistent, or if it is accompanied by other symptoms such as a stiff neck, fever, vision changes, confusion, weakness, or numbness, it would be advisable to seek professional medical attention. Similarly, if your headaches are becoming more frequent, changing in pattern, or significantly affecting your daily life, consulting a healthcare provider is recommended.\n\nA doctor can help to understand the specific characteristics of your headache, consider your overall health history, and provide an accurate assessment. This educational information is not a substitute for professional medical advice.",
+        "timestamp": "2026-08-22T14:56:02",
+        "agent": "health"
+    },
+    {
+        "role": "user",
+        "message": "I feel unmotivated.",
+        "timestamp": "2026-08-22T14:56:02"
+    },
+    {
+        "role": "assistant",
+        "message": "Hello Manoj,\n\nI understand you are feeling unmotivated today. It is a very common experience, and it is completely normal to go through phases like this. Acknowledging it is the first step.\n\nGiven your goal of losing 20 kg, and being 25 years old, this feeling can sometimes be a signal to refine your approach or reconnect with your core reasons. Think about what losing 20 kg would mean for you beyond the number on the scale. What kind of energy, confidence, or opportunities would that open up?\n\nWhen motivation is low, it can be helpful to break down large goals into much smaller, more achievable steps. Instead of thinking about the entire 20 kg, perhaps we can focus on one tiny action you can take today. What is the smallest, easiest thing you could do right now that would align with your health or productivity goals? This might be a five-minute stretch, planning tomorrow's vegetarian breakfast, or even just organizing one small part of your workspace.\n\nBuilding momentum from these small victories can slowly reignite your drive. Remember, consistent small efforts often yield more sustainable results than sporadic bursts of intense motivation. It is about progress, not perfection.\n\nWe can also explore how this feeling might relate to your productivity, career growth, or personal development. Sometimes, addressing one area can positively impact others.\n\nWhat is one very small, actionable step you feel you could comfortably commit to for the rest of today?",
+        "timestamp": "2026-08-22T14:56:09",
+        "agent": "life_coach"
+    },
+    {
+        "role": "user",
+        "message": "my weight is 95 kg",
+        "timestamp": "2026-08-22T14:58:11"
+    },
+    {
+        "role": "assistant",
+        "message": "Got it. Your weight is 95 kg",
+        "timestamp": "2026-08-22T14:58:11",
+        "agent": "memory"
+    },
+    {
+        "role": "user",
+        "message": "Create a diet plan for me.",
+        "timestamp": "2026-08-22T14:59:58"
+    },
+    {
+        "role": "assistant",
+        "message": "Hello Manoj,\n\nI am AURA AI, your Health and Life Companion, and I am pleased to assist you as your dedicated Diet and Nutrition Expert today.\n\nIt is great to see you taking proactive steps towards your health and well-being. Your goal to lose 20 kg is achievable with a focused, sustainable, and personalized approach, and I am here to guide you. At 25 years old, 100 kg, and 175 cm, your moderately active lifestyle provides a solid foundation. This plan will focus on healthy eating, weight management, nutritional balance, building sustainable habits, meeting your protein needs as a vegetarian, and maintaining calorie awareness.\n\nLet us begin by establishing a healthy calorie target for you. Based on your profile, your body currently needs approximately 3060 calories to maintain your current weight with moderate activity. To achieve your goal of losing 20 kg, we will aim for a gradual and sustainable weight loss of around 0.5 to 0.75 kg per week. This means creating a calorie deficit of about 500 to 750 calories daily. Therefore, we will target an intake of approximately 2000 to 2200 calories per day to support healthy fat loss while preserving muscle mass and providing ample energy.\n\nHere is a personalized vegetarian diet plan and nutrition recommendations designed for you, Manoj.\n\nYour Personalized Vegetarian Diet Plan\n\nThis plan is structured to provide balanced nutrition throughout your day, emphasizing whole foods, plant-based proteins, complex carbohydrates, and healthy fats.\n\nEarly Morning (6:30 AM):\n  Start your day with a glass of warm water with a squeeze of lemon.\n  Follow with 5-6 soaked almonds and 2 walnuts.\n\nBreakfast (8:00 AM):\n  Option 1: A bowl of oatmeal (approx 40-50g dry oats) cooked with water or unsweetened almond milk, topped with 1 scoop of vegetarian protein powder, 1/2 cup mixed berries, and a sprinkle of chia seeds.\n  Option 2: 2 multi-grain Rotis or whole wheat toast with a generous serving of paneer bhurji (scrambled cottage cheese) or scrambled tofu, made with plenty of vegetables like bell peppers and spinach.\n  Option 3: 2 moong dal chilas (savory lentil pancakes) with a side of mixed vegetable sambar or a tablespoon of mint chutney.\n\nMid-Morning Snack (10:30 AM - 11:00 AM):\n  A medium-sized fruit (e.g., apple, pear, orange).\n  Or 1 cup plain Greek yogurt (if dairy is consumed) or a handful of roasted chana (chickpeas).\n\nLunch (1:00 PM - 1:30 PM):\n  Option 1: 1.5 cups of mixed vegetable lentil soup (dal) with 1 cup brown rice or 2 whole wheat Rotis. A large serving of mixed green salad with a light vinaigrette dressing.\n  Option 2: A substantial mixed vegetable curry (e.g., green beans, carrots, peas, potatoes) with 1 cup quinoa and a bowl of curd or raita (yogurt with cucumber and spices).\n  Option 3: A large bowl of chickpea and vegetable salad with a side of whole wheat pita bread or a small portion of whole wheat pasta mixed with vegetables and a protein source like kidney beans.\n\nEvening Snack (4:30 PM - 5:00 PM):\n  A handful of mixed seeds (pumpkin, sunflower) or a small bowl of sprouts salad.\n  Or 1 cup of unsweetened green tea with a small fruit.\n  Or 2 rice cakes with a thin spread of peanut butter (no added sugar).\n\nDinner (7:30 PM - 8:00 PM):\n  Keep dinner lighter.\n  Option 1: 1-2 Rotis with a bowl of mixed vegetable and paneer sabzi (dry vegetable dish) or a bowl of kidney bean curry (rajma). Ensure a large portion of vegetables.\n  Option 2: A large bowl of vegetable clear soup with added tofu or chickpeas for protein.\n  Option 3: Grilled paneer or tofu skewers with a side of steamed vegetables (broccoli, bell peppers, zucchini).\n\nBefore Bed (if hungry, 30 mins before sleep):\n  A glass of warm unsweetened almond milk or a small handful of makhanas (fox nuts).\n\nKey Nutrition Recommendations for Manoj:\n\nProtein Requirements:\n  As a vegetarian, it is crucial to ensure adequate protein intake for satiety and muscle maintenance during weight loss. Aim for approximately 1.2-1.5 grams of protein per kilogram of your current body weight, which would be around 120-150 grams daily.\n  Excellent vegetarian protein sources include: paneer, tofu, tempeh, lentils (dal), chickpeas, kidney beans, black beans, quinoa, edamame, vegetarian protein powders (soy, pea, rice), nuts, and seeds.\n\nCalorie Awareness and Portion Control:\n  While you do not need to count every single calorie, become mindful of portion sizes. Use measuring cups and spoons initially to understand what a serving looks like.\n  Listen to your body's hunger and fullness cues. Eat slowly and mindfully.\n\nHealthy Fats:\n  Include healthy fats in moderation, such as those found in avocados, nuts, seeds, olive oil, and ghee (if consumed). These are essential for hormone production and satiety.\n\nComplex Carbohydrates and Fiber:\n  Prioritize complex carbohydrates from whole grains like oats, brown rice, quinoa, whole wheat bread, and millets. These provide sustained energy and are rich in fiber.\n  Fiber is vital for digestive health and helps you feel full longer. Ensure your diet includes plenty of fruits, vegetables, lentils, and whole grains.\n\nHydration:\n  Drink at least 8-10 glasses (2-3 liters) of water daily. Water is crucial for metabolism, digestion, and overall health. Sometimes, thirst can be mistaken for hunger.\n\nLimit Processed Foods and Sugars:\n  Minimize intake of highly processed foods, sugary drinks, deep-fried items, and refined carbohydrates. These often provide empty calories and can hinder your weight loss progress.\n\nSustainable Habits:\n  Meal Preparation: Plan your meals and snacks in advance, perhaps once or twice a week. This helps ensure you always have healthy options readily available and reduces the likelihood of unhealthy choices.\n  Cooking at Home: Aim to cook most of your meals at home, giving you control over ingredients and portion sizes.\n  Mindful Eating: Eat without distractions, savor your food, and chew thoroughly. This helps you recognize fullness signals.\n  Consistency: The key to weight loss and maintaining it is consistency. Stick to your plan most of the time, allowing for occasional flexibility without derailing your progress.\n  Prioritize Sleep: Aim for 7-9 hours of quality sleep per night. Poor sleep can affect appetite-regulating hormones and make weight loss more challenging.\n  Manage Stress: High stress levels can impact eating habits and weight. Incorporate stress-reducing activities like meditation, yoga, or hobbies.\n\nSupplementation (Consult your doctor):\n  As a vegetarian, consider discussing with your doctor or a registered dietitian about potential supplementation for Vitamin B12 and Vitamin D, which are often limited in plant-based diets. Omega-3 fatty acids from flaxseeds or algae-based supplements can also be beneficial.\n\nThis plan is a template, Manoj. Feel free to adjust portion sizes slightly based on your hunger and energy levels, keeping your overall calorie target in mind. Your journey to losing 20 kg is a marathon, not a sprint. Be patient, consistent, and kind to yourself throughout the process.\n\nPlease remember that this general advice and it is always a good idea to consult with your doctor or a registered dietitian before making significant changes to your diet, especially when aiming for substantial weight loss, to ensure it is appropriate for your individual health needs.\n\nI am here to support you every step of the way. How would you like to proceed or what further questions do you have?",
+        "timestamp": "2026-08-22T15:00:15",
+        "agent": "diet"
+    },
+    {
+        "role": "user",
+        "message": "Give me a workout plan.",
+        "timestamp": "2026-08-22T15:00:15"
+    },
+    {
+        "role": "assistant",
+        "message": "🏋️ Goal\n• Manoj, lose 20 kg, build strength, gain muscle, and enhance mobility.\n\n📅 Weekly Plan\n\nMonday\n• Full Body Strength (Compound lifts)\n\nTuesday\n• Moderate Cardio (30 min) & Mobility\n\nWednesday\n• Full Body Strength (Progressive overload)\n\nThursday\n• Active Recovery (Walk/Stretch)\n\nFriday\n• Full Body Strength (Hypertrophy focus)\n\nSaturday\n• LISS Cardio (60 min walk/cycle)\n\nSunday\n• Rest & Recovery\n\n⏱ Workout Duration\n• 45-60 minutes/day\n\n💡 Tips\n• Prioritize vegetarian protein for muscle gain.\n• Increase daily steps for additional fat loss.\n• Focus on proper form and hydration.",
+        "timestamp": "2026-08-22T15:00:27",
+        "agent": "fitness"
+    },
+    {
+        "role": "user",
+        "message": "I have a headache.",
+        "timestamp": "2026-08-22T15:00:27"
+    },
+    {
+        "role": "assistant",
+        "message": "Hello. I understand you are experiencing a headache. It can certainly be uncomfortable. As AURA AI's Health Assistant, I can provide some general educational information about headaches.\n\nHeadaches are very common and can have many different causes. It is important to remember that I cannot diagnose your specific situation, but I can share some common factors associated with headaches.\n\nSome frequent reasons people experience headaches include:\n\n  Stress and tension\n  Dehydration\n  Lack of adequate sleep\n  Eye strain\n  Skipping meals\n  Changes in weather or barometric pressure\n  Certain foods or drinks, such as caffeine withdrawal\n\nThere are also different types of headaches. For example, tension headaches are often described as a dull, aching pain or a feeling of tightness around the head. Migraines are another type, which can involve more intense pain, often on one side of the head, and may be accompanied by sensitivity to light and sound, or nausea. Cluster headaches are less common but can be very severe.\n\nFor general comfort, if your headache is mild, some people find relief with simple measures. These might include resting in a quiet, dark room, ensuring you are well hydrated, or applying a cool compress to your forehead. Over-the-counter pain relievers can sometimes help with mild to moderate headaches, but it is always wise to follow the instructions on the label.\n\nIt is always advisable to seek professional medical attention if you experience any concerning symptoms. You may wish to consult a doctor or healthcare provider if:\n\n  Your headache is sudden and very severe\n  It is accompanied by a fever, stiff neck, rash, confusion, seizures, or weakness\n  You have vision changes, numbness, or difficulty speaking\n  Your headache is persistent or getting worse\n  It interferes significantly with your daily life\n  It is different from any headache you have experienced before\n  You have had a recent head injury\n\nA medical professional can properly evaluate your symptoms, understand your medical history, and provide an accurate assessment and guidance tailored to your specific needs. Please consider reaching out to them for personalized advice.",
+        "timestamp": "2026-08-22T15:00:35",
+        "agent": "health"
+    },
+    {
+        "role": "user",
+        "message": "I feel unmotivated.",
+        "timestamp": "2026-08-22T15:00:35"
+    },
+    {
+        "role": "assistant",
+        "message": "Hello Manoj, it sounds like you are feeling unmotivated right now. That is a completely normal feeling that many people experience, especially when working towards significant goals like yours to lose 20 kg. It is important to acknowledge this feeling without judgment.\n\nTo help you regain momentum, let's first think about why this goal is important to you. Remember that feeling of determination when you set out to lose 20 kg? Connecting with that original motivation can be a powerful spark. Consider what a difference losing 20 kg will make to your life and well-being.\n\nSometimes, a big goal can feel overwhelming. Since your current weight is 100 kg and your height is 175 cm, let's consider breaking down your 20 kg weight loss goal into smaller, more manageable steps. Perhaps focus on losing 2-3 kg in the next month, or increasing your activity level by a specific amount each week. As you are moderately active, you might set a goal to add an extra 15 minutes to your daily walk or try a new form of exercise that aligns with your vegetarian diet and energy levels. Achieving these smaller milestones can build confidence and motivation.\n\nThink about what you can do today, even something small, that moves you closer to your goal. As a vegetarian, maybe it is preparing a healthy meal, or since you are moderately active, it could be dedicating 30 minutes to a brisk walk. Celebrating these small daily victories, no matter how minor they seem, will accumulate and keep you going.\n\nEstablishing a clear routine for your activities and meal planning, aligned with your vegetarian diet, can remove the need for daily decision-making and reduce the feeling of \"should\" that often accompanies unmotivation. Consistency is key, even more so than intensity, especially when motivation is low.\n\nIt is also important to be kind to yourself. There will be days when motivation dips. Instead of being hard on yourself, acknowledge the feeling and gently redirect your focus to your next small, positive action. Your journey to lose 20 kg is a marathon, not a sprint.\n\nManoj, remember that you have a clear goal and the capability to achieve it. Taking one step at a time, even when you do not feel like it, is a huge part of building lasting motivation and achieving your desired outcome. We can explore more specific strategies if you like.",
+        "timestamp": "2026-08-22T15:00:44",
+        "agent": "life_coach"
+    },
+    {
+        "role": "user",
+        "message": "what is my name",
+        "timestamp": "2026-08-22T15:00:44"
+    },
+    {
+        "role": "assistant",
+        "message": "Your name is Manoj",
+        "timestamp": "2026-08-22T15:00:44",
+        "agent": "memory"
+    },
+    {
+        "role": "user",
+        "message": "calculate my bmi",
+        "timestamp": "2026-08-22T15:00:44"
+    },
+    {
+        "role": "assistant",
+        "message": "Your BMI is 32.65",
+        "timestamp": "2026-08-22T15:00:44",
+        "agent": "calculator"
+    },
+    {
+        "role": "user",
+        "message": "show my progress",
+        "timestamp": "2026-08-22T15:00:44"
+    },
+    {
+        "role": "assistant",
+        "message": "Name: Manoj\nGoal: Lose 20 kg\n\nWorkouts Completed: 3",
+        "timestamp": "2026-08-22T15:00:44",
+        "agent": "progress"
+    },
+    {
+        "role": "user",
+        "message": "what is my goal",
+        "timestamp": "2026-08-22T15:07:53"
+    },
+    {
+        "role": "assistant",
+        "message": "Your goal is Lose 20 kg",
+        "timestamp": "2026-08-22T15:07:53",
+        "agent": "memory"
+    },
+    {
+        "role": "user",
+        "message": "trigger",
+        "timestamp": "2026-08-22T15:17:07"
+    },
+    {
+        "role": "user",
+        "message": "what is my name",
+        "timestamp": "2026-08-22T15:18:19"
+    },
+    {
+        "role": "assistant",
+        "message": "Your name is Manoj",
+        "timestamp": "2026-08-22T15:18:19",
+        "agent": "memory"
+    },
+    {
+        "role": "user",
+        "message": "what is my goal",
+        "timestamp": "2026-08-22T15:18:19"
+    },
+    {
+        "role": "assistant",
+        "message": "Your goal is Lose 20 kg",
+        "timestamp": "2026-08-22T15:18:19",
+        "agent": "memory"
+    },
+    {
+        "role": "user",
+        "message": "what do you know about me",
+        "timestamp": "2026-08-22T15:18:19"
+    },
+    {
+        "role": "assistant",
+        "message": "Name: Manoj\nAge: 25\nWeight: 100\nHeight: 175\nGoal: Lose 20 kg\nDiet Type: Vegetarian\nActivity Level: Moderately Active",
+        "timestamp": "2026-08-22T15:18:19",
+        "agent": "memory"
+    },
+    {
+        "role": "user",
+        "message": "calculate my bmi",
+        "timestamp": "2026-08-22T15:18:19"
+    },
+    {
+        "role": "assistant",
+        "message": "Your BMI is 32.65",
+        "timestamp": "2026-08-22T15:18:19",
+        "agent": "calculator"
+    },
+    {
+        "role": "user",
+        "message": "calculate my calories",
+        "timestamp": "2026-08-22T15:18:19"
+    },
+    {
+        "role": "assistant",
+        "message": "Maintenance Calories: 3000\n\nFat Loss Calories: 2500",
+        "timestamp": "2026-08-22T15:18:19",
+        "agent": "calculator"
+    },
+    {
+        "role": "user",
+        "message": "protein requirement",
+        "timestamp": "2026-08-22T15:18:19"
+    },
+    {
+        "role": "assistant",
+        "message": "Daily Protein Target:\n\n180 grams",
+        "timestamp": "2026-08-22T15:18:19",
+        "agent": "calculator"
+    },
+    {
+        "role": "user",
+        "message": "show my progress",
+        "timestamp": "2026-08-22T15:18:19"
+    },
+    {
+        "role": "assistant",
+        "message": "Name: Manoj\nGoal: Lose 20 kg\n\nWorkouts Completed: 3",
+        "timestamp": "2026-08-22T15:18:19",
+        "agent": "progress"
+    },
+    {
+        "role": "user",
+        "message": "Create a diet plan for me.",
+        "timestamp": "2026-08-22T15:18:19"
+    },
+    {
+        "role": "assistant",
+        "message": "Hello Manoj,\n\nAs AURA AI's Diet and Nutrition Expert, I am pleased to help you on your journey to lose 20 kg. Your profile tells us you are 25 years old, weigh 100 kg, are 175 cm tall, and are moderately active with a vegetarian diet preference. Our plan for you will focus on healthy eating, effective weight management, nutritional balance, sustainable habits, adequate protein intake, and calorie awareness.\n\nYour current estimated daily calorie needs to maintain your weight, given your moderate activity, are around 3000-3100 calories. To achieve a healthy and sustainable weight loss of approximately 0.7 to 1 kg per week, we will aim for a daily intake of about 2200-2400 calories. This creates a good calorie deficit while ensuring you get sufficient nutrients and energy.\n\nHere is a personalized diet plan and nutrition recommendations designed just for you, Manoj:\n\nYour Personalized Diet Plan\n\nEarly Morning (6:30 AM - 7:00 AM)\nStart your day with one glass of warm water infused with half a lemon and a small piece of grated ginger. You could also choose a glass of plain warm water. This helps kickstart your metabolism.\n\nBreakfast (8:00 AM - 8:30 AM)\nFocus on protein and complex carbohydrates to keep you full and energized.\nOption 1: One bowl of oats (around 40-50g dry oats) cooked with water or unsweetened almond milk, topped with a handful of mixed nuts (almonds, walnuts) and seeds (chia, flax seeds), and a small serving of fruit like berries or half a banana.\nOption 2: Two whole wheat paneer parathas (use minimal oil) with a bowl of plain curd. Ensure the paneer filling is generous.\nOption 3: A vegetable and sprout poha or upma (around 1.5 cups) with plenty of added vegetables and a small serving of roasted peanuts or a side of plain curd.\nOption 4: Two medium size moong dal chillas or lentil pancakes, filled with grated paneer or mixed vegetables, served with green chutney.\n\nMid-Morning Snack (11:00 AM - 11:30 AM)\nKeep it light to curb hunger until lunch.\nChoose one option: one medium-sized fruit like an apple, orange, or pear, a small bowl of plain Greek yogurt or homemade curd, or a handful of 10-12 almonds.\n\nLunch (1:30 PM - 2:00 PM)\nAim for a balanced meal with good portions of protein, fiber, and complex carbohydrates.\nOne large bowl of mixed vegetable salad (cucumber, tomatoes, carrots, lettuce, bell peppers).\nTwo medium whole wheat rotis or one bowl of brown rice (around 100g cooked).\nOne bowl of protein-rich dal (lentil soup like toor, masoor, or moong dal) or one bowl of a paneer, tofu, or mixed vegetable curry (use minimal oil).\nOne bowl of plain curd or raita.\n\nEvening Snack (4:30 PM - 5:00 PM)\nPrevent overeating at dinner with a healthy snack.\nChoose one option: a small bowl of roasted chana (chickpeas), a bowl of sprouted moong salad, one medium fruit, or a handful of makhanas (fox nuts). Avoid fried snacks or packaged foods.\n\nDinner (7:30 PM - 8:00 PM)\nKeep dinner lighter and earlier for better digestion and sleep.\nOption 1: Two small whole wheat rotis with one large bowl of mixed vegetable sabzi and one bowl of dal or a paneer bhurji.\nOption 2: A large bowl of vegetable soup with added lentils or paneer/tofu for protein.\nOption 3: A large serving of quinoa or broken wheat (dalia) upma with plenty of vegetables and a side of plain curd.\nOption 4: A mixed vegetable and lentil khichdi (use brown rice or millets) with a small dollop of ghee.\n\nBefore Bed (If hungry, 9:30 PM - 10:00 PM)\nA glass of warm turmeric milk (use unsweetened almond milk or skim milk if preferred) or a small handful of walnuts.\n\nImportant Nutrition Recommendations for Manoj\n\nHydration is Key: Drink at least 8-10 glasses of water throughout the day. Water aids metabolism, helps with satiety, and is crucial for overall health. You can include herbal teas or infused water (cucumber, mint) as well.\n\nFocus on Protein: As a vegetarian aiming for weight loss, ensuring adequate protein is vital for muscle preservation and satiety. Include sources like paneer, tofu, tempeh, lentils, chickpeas, beans, quinoa, dairy products (curd, buttermilk), and nuts/seeds in every meal. We are targeting around 100-120 grams of protein daily for you.\n\nChoose Whole Foods: Prioritize whole grains (whole wheat, brown rice, millets, quinoa), fresh fruits, plenty of vegetables, and plant-based protein sources. Limit processed foods, sugary drinks, and refined grains.\n\nHealthy Fats: Incorporate healthy fats from sources like avocados, nuts, seeds, olive oil, and ghee in moderation. These are important for hormone function and nutrient absorption.\n\nFiber Rich Foods: Load up on vegetables, fruits, legumes, and whole grains. Fiber promotes digestive health, helps you feel full, and can aid in blood sugar regulation.\n\nMindful Eating: Pay attention to your hunger and fullness cues. Eat slowly, savor your food, and avoid distractions like screens during meals.\n\nSustainable Habits: Consistency is more important than perfection. If you have an occasional treat, simply get back on track with your next meal. This is a journey towards sustainable healthy habits.\n\nActivity Level: Continue with your moderately active routine. Combining a healthy diet with regular exercise is the most effective way to achieve and maintain weight loss.\n\nSleep: Aim for 7-9 hours of quality sleep each night. Poor sleep can impact hormones that regulate appetite and metabolism.\n\nMonitor Progress: Keep track of your food intake initially to understand portion sizes and calorie awareness. While not strictly necessary long term, it can be very insightful in the beginning. Focus on how your clothes fit and how you feel, not just the number on the scale.\n\nListen to Your Body: This is a general guideline. Adjust portion sizes based on your hunger levels and energy. If you feel too hungry, ensure you are getting enough protein and fiber.\n\nManoj, this plan is a strong foundation for your weight loss journey. Remember that consistency and patience are your best allies. I am here to support you in making these healthy changes a sustainable part of your life.",
+        "timestamp": "2026-08-22T15:18:36",
+        "agent": "diet"
+    },
+    {
+        "role": "user",
+        "message": "Give me a workout plan.",
+        "timestamp": "2026-08-22T15:18:36"
+    },
+    {
+        "role": "assistant",
+        "message": "🏋️ Goal\nLose 20 kg, gain muscle, improve mobility.\n\n📅 Weekly Plan\n\nMonday\n• Full Body Strength (Squats, Push-ups, Rows)\n\nTuesday\n• Active Recovery (Walk, Stretching)\n\nWednesday\n• Lower Body Strength (Lunges, Deadlifts, Calf Raises)\n\nThursday\n• Mobility & Core (Yoga, Plank, Bird-Dog)\n\nFriday\n• Upper Body Strength (Overhead Press, Pull-ups/Lats, Dips)\n\nSaturday\n• Moderate Cardio (Jogging, Cycling)\n\nSunday\n• Rest & Recovery\n\n⏱ Workout Duration\n• 45-60 minutes/day\n\n💡 Tips\n• Focus on proper form for Manoj.\n• Increase vegetarian protein for muscle.\n• Stay hydrated, prioritize sleep.",
+        "timestamp": "2026-08-22T15:18:45",
+        "agent": "fitness"
+    },
+    {
+        "role": "user",
+        "message": "I have a headache.",
+        "timestamp": "2026-08-22T15:18:45"
+    },
+    {
+        "role": "assistant",
+        "message": "It sounds like you are experiencing a headache. Headaches are a very common experience, and they can vary a great deal in their type, intensity, and location. Many people will have headaches from time to time.\n\nHeadaches can be influenced by a wide range of factors. Common reasons can include dehydration, stress, not getting enough sleep, eye strain from screens, skipping meals, caffeine withdrawal, or even changes in weather patterns. Sometimes, tension in the neck and shoulders can also contribute to a headache.\n\nFor mild or occasional headaches, some general approaches that might offer temporary relief include resting in a quiet, dark room, staying well-hydrated by drinking water, applying a cool compress to your forehead, or practicing relaxation techniques. Over-the-counter pain relievers, used according to their instructions, can also sometimes help manage discomfort. Identifying and avoiding potential triggers, if you can determine them, may also be helpful.\n\nIt is important to be aware of when a headache might warrant a visit to a healthcare professional. You should consider seeking medical advice if your headache is sudden and very severe, if it is accompanied by other symptoms such as fever, stiff neck, confusion, vision changes, weakness, numbness, or difficulty speaking. Also, if your headaches are becoming more frequent, more severe, or are different from headaches you have experienced before, consulting a doctor is a good step. If a headache interferes significantly with your daily life, or if you have concerns about it, professional medical evaluation is recommended.\n\nPlease remember that this information is for educational purposes and is not intended to diagnose any condition. If you are concerned about your headache, or if it persists, worsens, or is accompanied by other symptoms, it is always best to consult with a doctor or another qualified healthcare provider. They can provide a proper assessment and personalized guidance.",
+        "timestamp": "2026-08-22T15:18:50",
+        "agent": "health"
+    },
+    {
+        "role": "user",
+        "message": "I feel unmotivated.",
+        "timestamp": "2026-08-22T15:18:50"
+    },
+    {
+        "role": "assistant",
+        "message": "Hello Manoj,\n\nIt is completely normal to feel unmotivated sometimes, especially when you are working towards significant goals like losing 20 kg and focusing on career and personal development. Everyone experiences these moments.\n\nLet us reframe this feeling into an opportunity to build stronger habits and reconnect with your purpose.\n\nFirst, remember your 'why'. You are working towards a healthier you, aiming to lose 20 kg. That is a powerful goal. Sometimes, motivation wanes when the end goal feels too far away.\n\nHere is what we can do to spark that motivation again:\n\nBreak Down Your Goals: For your goal of losing 20 kg, instead of focusing on the entire amount, let us aim for a smaller, more immediate target. Perhaps focus on losing 2 kg this month. This makes the goal feel achievable and less overwhelming.\n\nStart Small: On days you feel unmotivated, just commit to the absolute minimum. For instance, instead of a full workout, simply take a 15-minute walk. Or prepare just one healthy meal for the day. Consistency with small actions is more powerful than sporadic bursts of intense activity. As a moderately active individual, you already have a good foundation to build on.\n\nRevisit Your Routine: Sometimes a slight adjustment to your daily schedule can make a big difference. Can you dedicate the first 15-30 minutes of your day to something related to your goals, whether it is planning your meals, reviewing a career-related article, or a quick stretching session?\n\nCelebrate Small Victories: When you achieve that 2 kg weight loss for the month, acknowledge it. When you stick to your vegetarian diet plan for a week, recognize your effort. These small celebrations build momentum and reinforce positive habits.\n\nConnect with Your Purpose: Think about how achieving your goal to lose 20 kg, or growing in your career, will positively impact your life at 25. Visualizing the benefits can be a strong motivator.\n\nMotivation often follows action, Manoj. Start with one small, actionable step today related to your goals, and let us build from there. You have the ability to create the change you want.",
+        "timestamp": "2026-08-22T15:18:57",
+        "agent": "life_coach"
+    },
+    {
+        "role": "user",
+        "message": "calculate my bmi",
+        "timestamp": "2026-08-22T15:21:41"
+    },
+    {
+        "role": "assistant",
+        "message": "Your BMI is 32.65",
+        "timestamp": "2026-08-22T15:21:41",
+        "agent": "calculator"
+    },
+    {
+        "role": "user",
+        "message": "what is my name",
+        "timestamp": "2026-08-22T15:22:42"
+    },
+    {
+        "role": "assistant",
+        "message": "Your name is Manoj",
+        "timestamp": "2026-08-22T15:22:42",
+        "agent": "memory"
+    },
+    {
+        "role": "user",
+        "message": "Hello",
+        "timestamp": "2026-08-22T17:10:54"
+    },
+    {
+        "role": "assistant",
+        "message": "Hello Manoj,\n\nIt is a pleasure to connect with you. I am AURA AI, your Life Coach. I am here to support you in areas like productivity, motivation, goal setting, career growth, and personal development.\n\nYou mentioned your goal is to lose 20 kg, and as a moderately active vegetarian, we can certainly work together to help you achieve that.\n\nHow can I assist you today, Manoj? Perhaps we can start by discussing a specific goal or an area you would like to focus on right now.",
+        "timestamp": "2026-08-22T17:10:58",
+        "agent": "life_coach"
+    },
+    {
+        "role": "user",
+        "message": "Hi",
+        "timestamp": "2026-08-22T17:14:48"
+    },
+    {
+        "role": "assistant",
+        "message": "Hi Manoj! It's great to connect with you.\n\nI'm AURA AI, your Life Coach. I'm here to support you with things like productivity, motivation, goal setting, career growth, and personal development.\n\nYou have a clear goal of losing 20 kg, and as a moderately active individual with a vegetarian diet, you have a great starting point.\n\nWhat would you like to focus on first today, Manoj, or what's been on your mind?",
+        "timestamp": "2026-08-22T17:14:52",
+        "agent": "life_coach"
+    },
+    {
+        "role": "user",
+        "message": "Hi",
+        "timestamp": "2026-08-22T17:16:57"
+    },
+    {
+        "role": "assistant",
+        "message": "Hello Ananya! I am AURA AI, your dedicated Life Coach. It is great to connect with you.\n\nMy aim is to support you in areas like productivity, motivation, goal setting, career growth, and personal development.\n\nGiven your goal to lose 20 kg and your moderately active lifestyle, how can I best assist you today? Are you looking for strategies to stay motivated, tips for setting effective daily habits, or something else?",
+        "timestamp": "2026-08-22T17:17:05",
+        "agent": "life_coach"
     }
 ]

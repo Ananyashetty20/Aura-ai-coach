@@ -1,9 +1,9 @@
 {
-    "name": "Manoj",
-    "age": "23",
-    "weight": "85 kg",
-    "height": "175 cm",
-    "goal": "loose 10 kg",
+    "name": "Ananya",
+    "age": 23,
+    "weight": "100",
+    "height": 175,
+    "goal": "Lose 20 kg",
     "diet_type": "Vegetarian",
     "activity_level": "Moderately Active"
 }

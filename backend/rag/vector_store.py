@@ -1,45 +1,69 @@
+"""Build the AURA knowledge-base index.
+
+Run from the backend directory:  python load_knowledge.py
+
+Uses upsert with a stable id per source file, so re-running refreshes the
+index instead of failing on duplicate ids.
+"""
+
 import os
-import chromadb
 
-from sentence_transformers import SentenceTransformer
+KNOWLEDGE_PATH = os.path.join("..", "knowledge_base")
 
-model = SentenceTransformer("all-MiniLM-L6-v2")
+COLLECTION_NAME = "aura_knowledge"
 
-client = chromadb.PersistentClient(
-    path="database/chroma_db"
-)
-
-collection = client.get_or_create_collection(
-    name="aura_knowledge"
-)
+CHROMA_PATH = "database/chroma_db"
 
 
 def load_knowledge():
 
-    base_path = "../knowledge_base"
+    import chromadb
+    from sentence_transformers import SentenceTransformer
 
-    doc_id = 1
+    model = SentenceTransformer("all-MiniLM-L6-v2")
 
-    for root, dirs, files in os.walk(base_path):
+    client = chromadb.PersistentClient(path=CHROMA_PATH)
 
-        for file in files:
+    collection = client.get_or_create_collection(name=COLLECTION_NAME)
 
-            if file.endswith(".txt"):
+    if not os.path.isdir(KNOWLEDGE_PATH):
+        print(f"No knowledge base found at {KNOWLEDGE_PATH}")
+        return
 
-                path = os.path.join(root, file)
+    loaded = 0
 
-                with open(path, "r", encoding="utf-8") as f:
+    for root, _dirs, files in os.walk(KNOWLEDGE_PATH):
 
-                    content = f.read()
+        for file in sorted(files):
 
-                embedding = model.encode(content).tolist()
+            if not file.endswith(".txt"):
+                continue
 
-                collection.add(
-                    ids=[str(doc_id)],
-                    documents=[content],
-                    embeddings=[embedding]
-                )
+            path = os.path.join(root, file)
 
-                doc_id += 1
+            with open(path, "r", encoding="utf-8") as handle:
+                content = handle.read().strip()
 
-    print("Knowledge Base Loaded!")
+            if not content:
+                continue
+
+            # Stable id so re-running updates rather than duplicates.
+            doc_id = os.path.relpath(path, KNOWLEDGE_PATH).replace("\\", "/")
+
+            collection.upsert(
+                ids=[doc_id],
+                documents=[content],
+                embeddings=[model.encode(content).tolist()],
+                metadatas=[{"source": doc_id}],
+            )
+
+            loaded += 1
+
+            print(f"  indexed {doc_id} ({len(content)} chars)")
+
+    print(f"\nKnowledge base loaded: {loaded} documents "
+          f"({collection.count()} total in collection).")
+
+
+if __name__ == "__main__":
+    load_knowledge()

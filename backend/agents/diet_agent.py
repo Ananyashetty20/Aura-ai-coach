@@ -35,4 +35,4 @@ def handle_diet_query(query: str):
     {query}
     """
 
-    return "[DIET AGENT]\n\n" + generate_response(prompt)
+    return generate_response(prompt)

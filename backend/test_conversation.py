@@ -13,9 +13,9 @@ while True:
 
     if user_text.lower() in ["exit", "quit", "stop", "goodbye"]:
 
-        print("Goodbye Manoj!")
+        print("Goodbye Ananya!")
 
-        speak("Goodbye Manoj!")
+        speak("Goodbye Ananya!")
 
         break
 

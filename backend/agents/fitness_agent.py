@@ -31,8 +31,57 @@ def handle_fitness_query(query: str):
 
     Use the user's profile whenever possible.
 
+    IMPORTANT:
+
+    Keep responses concise and easy to read.
+
+    Return the response EXACTLY in this format:
+
+    🏋️ Goal
+    <goal>
+
+    📅 Weekly Plan
+
+    Monday
+    • Workout
+
+    Tuesday
+    • Workout
+
+    Wednesday
+    • Workout
+
+    Thursday
+    • Workout
+
+    Friday
+    • Workout
+
+    Saturday
+    • Workout
+
+    Sunday
+    • Workout
+
+    ⏱ Workout Duration
+    • xx minutes/day
+
+    💡 Tips
+    • Tip 1
+    • Tip 2
+    • Tip 3
+
+    Rules:
+    - Use bullet points
+    - Use headings
+    - No long paragraphs
+    - No motivational speeches
+    - No explanations unless asked
+    - Maximum 120 words
+    - Make the workout practical
+
     User Query:
     {query}
     """
 
-    return "[FITNESS AGENT]\n\n" + generate_response(prompt)
+    return generate_response(prompt)
